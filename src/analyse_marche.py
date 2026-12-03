@@ -34,16 +34,23 @@ OFFRES_12M = "TOFF-CUMUL12MOIS"               # toutes offres (France Travail et
 DEMANDEURS = "ABC"                            # catégories A, B, C : tenus de chercher un emploi
 BLEU, ORANGE, GRIS = "#1f4e79", "#e07b39", "#9aa5b1"
 
-# Repérage de compétences du profil dans les libellés du ROME (texte normalisé)
+# Correspondance entre le profil (formation Wild Code School + projets) et les « savoirs » du ROME.
+# Chaque entrée : compétence du profil -> motif cherché dans le libellé ROME normalisé (sans accents).
 PROFIL_ROME = {
-    "Python": r"python",
-    "SQL / bases de données": r"\bsql\b|base de donnees|mysql|postgre",
-    "Power BI / outils BI": r"business intelligence|\bbi\b|decisionnel|power bi|tableau de bord",
-    "Statistiques": r"statisti|econometr",
-    "Machine learning": r"machine learning|apprentissage automatique",
-    "Big data": r"big data",
-    "Data visualisation": r"visualisation|dataviz",
+    "Python": r"python|langages? de programmation",
+    "SQL / bases de données": r"\bsql\b|mysql|postgre|base de donnees|bases de donnees|\bsgbd\b",
+    "Power BI / BI / tableaux de bord": r"business intelligence|tableaux? de bord|reporting|decisionnel",
+    "Data visualisation": r"visualisation",
+    "Statistiques": r"statisti|econometr|regression|variance|probabilit",
+    "Machine learning / IA": r"machine learning|intelligence artificielle|analyse predictive|data mining|exploration de donnees",
+    "Big data (Spark, Hadoop, BigQuery)": r"big data|hadoop",
+    "Préparation et intégration de données (ETL, Airflow)": r"integration de donnees|pipelines? de donnees|nettoyage de donnees|data ?warehouse|automatisation",
+    "Analyse de données": r"analyse (de |des )?donnees",
+    "Méthode agile": r"agile",
+    "Anglais": r"anglais",
 }
+# Les diplômes cités par le ROME ne sont pas des compétences : on les écarte de la comparaison.
+DIPLOME = r"^(master|mastere|licence|ingenieur diplome|titre d.ingenieur|drt|expert en sciences)"
 
 
 def normaliser(t):
@@ -143,10 +150,15 @@ def competences(r):
     s = r[r.type == "SAVOIR"].drop_duplicates(["activite", "libelle"]).copy()
     s["metier"] = s["activite"].map(METIERS_DATA)
     s["libelle_norm"] = s["libelle"].map(normaliser)
+    s = s[~s["libelle_norm"].str.match(DIPLOME)]
     s["dans_mon_profil"] = s["libelle_norm"].map(
         lambda t: next((nom for nom, m in PROFIL_ROME.items() if re.search(m, t)), None))
-    couverture = (s.groupby("metier")["dans_mon_profil"].apply(lambda x: round(x.notna().mean() * 100))
-                  .sort_values(ascending=False).to_dict())
+    couverture = {}
+    for metier, g in s.groupby("metier"):
+        couverture[metier] = {"couverture_pct": round(g["dans_mon_profil"].notna().mean() * 100),
+                              "nb_savoirs": int(len(g)),
+                              "a_acquerir": sorted(g.loc[g["dans_mon_profil"].isna(), "libelle"])}
+    couverture = dict(sorted(couverture.items(), key=lambda kv: -kv[1]["couverture_pct"]))
     return s.drop(columns="libelle_norm"), couverture
 
 
@@ -154,6 +166,29 @@ def competences(r):
 def style(ax):
     for c in ("top", "right"):
         ax.spines[c].set_visible(False)
+
+
+def graphique_cibles(metiers, couverture, dossier, p_off):
+    """Où postuler ? Volume d'offres dans la région en fonction de la couverture de mon profil."""
+    m = metiers.copy()
+    m["couverture"] = m["metier"].map(lambda x: couverture.get(x, {}).get("couverture_pct"))
+    m = m.dropna(subset=["couverture"])
+    fig, ax = plt.subplots(figsize=(8, 5))
+    concurrence = m["demandeurs_par_offre_pdl"].fillna(0)
+    points = ax.scatter(m["couverture"], m["offres_12m_pdl"], s=80 + concurrence * 400, c=concurrence,
+                        cmap="Oranges", vmin=0, vmax=1, edgecolor=BLEU, linewidth=1)
+    decalages = {"Consultant décisionnel - BI": (-20, 10), "Développeur décisionnel - BI": (8, -14),
+                 "Ingénieur statisticien": (10, 6), "Chief Data Officer": (8, -10)}
+    for _, l in m.iterrows():
+        ax.annotate(l["metier"], (l["couverture"], l["offres_12m_pdl"]), xytext=decalages.get(l["metier"], (8, 4)),
+                    textcoords="offset points", fontsize=8.5)
+    ax.set_xlabel("Part des savoirs du ROME couverts par mon profil (%)")
+    ax.set_ylabel(f"Offres en Pays de la Loire (12 mois à {p_off})")
+    ax.set_xlim(20, 100)
+    ax.set_title("Où postuler ? Volume d'offres et adéquation avec mon profil", loc="left")
+    fig.colorbar(points, ax=ax, label="Demandeurs d'emploi par offre")
+    style(ax)
+    fig.tight_layout(); fig.savefig(dossier / "metiers_cibles.png", dpi=150); plt.close(fig)
 
 
 def graphiques(series, metiers, deps, dossier, p_off, p_de):
@@ -232,13 +267,14 @@ def main():
         "par_departement": deps.to_dict(orient="records"),
         "profil_offres_data_pdl": profil,
         "tension": tens.to_dict(orient="records"),
-        "couverture_savoirs_rome_pct": couverture,
+        "profil_vs_rome": couverture,
         "note": "Effectifs arrondis à la dizaine par France Travail (secret statistique). "
                 "La tension est publiée par grande famille professionnelle : plusieurs métiers partagent la même valeur.",
     }
     (sortie / "resultats.json").write_text(json.dumps(resultats, ensure_ascii=False, indent=2, default=float),
                                            encoding="utf-8")
     graphiques(series, metiers, deps, sortie, p_off, p_de)
+    graphique_cibles(metiers, couverture, sortie, p_off)
 
     pb = sortie / "powerbi"
     opts = dict(index=False, sep=";", decimal=",", encoding="utf-8-sig")

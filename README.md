@@ -1,84 +1,97 @@
 # Le marché de l'emploi data en Pays de la Loire
 
-Quelles compétences les entreprises de la région demandent-elles vraiment à un profil data, pour quels
-métiers, à quel salaire et avec quelle expérience ? Et quelle part de ces offres un data analyst junior
-couvre-t-il déjà ?
+Combien d'offres pour les métiers de la data dans la région, pour quels métiers, où, avec quelle
+concurrence ? Et vers quels postes un data analyst junior a-t-il intérêt à se tourner ?
 
-Projet personnel de **Patrick MWANIA MAZEMBE**, data analyst formé à la Wild Code School (IA et Big Data).
+Projet personnel de **Patrick MWANIA MAZEMBE**, data analyst formé à la Wild Code School (IA et Big Data),
+construit sur les **statistiques officielles de France Travail** (API Marché du travail) et le référentiel
+des métiers **ROME 4.0**.
 
-> **État du projet (décembre 2026) :** l'accès à l'API Offres d'emploi de France Travail est suspendu pour
-> les nouveaux utilisateurs. Le projet s'appuie donc sur les statistiques officielles de l'API
-> **Marché du travail** (offres, demandeurs d'emploi, tension par métier et territoire) et sur le référentiel
-> **ROME 4.0** (compétences par métier) : [`src/collecte_marche.py`](src/collecte_marche.py). La chaîne
-> d'analyse des annonces (`collecte.py`, `transformation.py`, `analyse.py`) est conservée, testée sur des
-> offres fictives, pour le jour où cet accès sera rouvert.
+## Résultats clés
 
-## Questions
+*Offres publiées sur les 12 mois jusqu'au 2e trimestre 2026 ; demandeurs d'emploi (catégories A, B, C)
+au 2e trimestre 2026 ; 9 métiers data du ROME 4.0.*
 
-1. Combien d'offres data sont publiées en Pays de la Loire, pour quels métiers et dans quels départements ?
-2. Quelles compétences techniques sont les plus demandées ?
-3. Quels salaires sont annoncés, pour quels contrats et quelle expérience exigée ?
-4. Quelle part des offres mon profil couvre-t-il, et quelles compétences dois-je apprendre en priorité ?
+- **1 590 offres data en Pays de la Loire**, soit 2,25 offres pour 1 000 (France métropolitaine : 2,65).
+- **Le marché data régional résiste mieux qu'ailleurs.** Depuis fin 2021, les offres data baissent de
+  **5 %** dans la région, contre **21 %** en France métropolitaine et **14 %** pour l'ensemble des métiers
+  de la région. Elles reculent toutefois de 18 % depuis leur pic de mi-2024.
+- **Data engineer domine (550 offres)**, devant Chargé d'études (350), Data analyst (210) et Analyste
+  décisionnel BI (200).
+- **La concurrence varie fortement selon le métier.** Data analyst est le métier data le plus disputé :
+  0,76 demandeur d'emploi par offre dans la région (1,42 en France). L'Analyste décisionnel BI ne compte que
+  10 demandeurs pour 200 offres.
+- **68 % des offres sont en Loire-Atlantique**, 13 % en Maine-et-Loire, 4 % en Mayenne.
+- **86 % de CDI**, et un Bac+5 demandé dans 53 % des offres.
+- **Recrutement jugé tendu** (4 à 5 sur 5) pour tous les métiers data de la région, davantage qu'au niveau
+  national (2 à 4 sur 5).
+
+| Évolution des offres | Où postuler ? |
+|---|---|
+| ![Évolution des offres data](reports/marche/evolution_offres_data.png) | ![Volume d'offres et adéquation avec mon profil](reports/marche/metiers_cibles.png) |
+
+| Offres et demandeurs par métier | Offres par département |
+|---|---|
+| ![Offres et demandeurs par métier](reports/marche/offres_demandeurs_metiers.png) | ![Offres par département](reports/marche/offres_departements.png) |
+
+**Conclusion pour un profil junior Python / SQL / Power BI :** le poste de Data analyst correspond le mieux
+au profil (87 % des savoirs du ROME couverts) mais c'est le plus concurrencé. L'**Analyste décisionnel BI**
+offre presque autant de postes, très peu de candidats et une bonne adéquation (64 %) : c'est la cible la
+plus prometteuse. Data engineer recrute le plus, mais demande des compétences encore à acquérir (cloud,
+Linux, Kafka, Java).
 
 ## Démarche
 
 | Étape | Script | Ce qu'il fait |
 |---|---|---|
-| 1. Collecte | [`src/collecte.py`](src/collecte.py) | Interroge l'API Offres d'emploi v2 de France Travail : 5 départements × 10 mots-clés, pagination, gestion des limites de débit. Stocke chaque offre brute dans SQLite avec sa première et sa dernière date de collecte. |
-| 2. Transformation | [`src/transformation.py`](src/transformation.py) | Classe les offres par famille de métier, convertit les salaires en brut annuel, repère 50 compétences dans le texte (expressions régulières testées), détecte le télétravail. |
-| 3. Analyse | [`src/analyse.py`](src/analyse.py) | Indicateurs clés (`reports/resultats.json`), graphiques, exports CSV pour Power BI, couverture de mon profil et compétences à acquérir. |
+| 1. Exploration | [`src/decouverte.py`](src/decouverte.py) | Teste l'accès aux API et enregistre leurs réponses brutes pour comprendre leur structure. |
+| 2. Collecte | [`src/collecte_marche.py`](src/collecte_marche.py) | 169 appels : offres (OFF_1), demandeurs (DE_1), tension (PERSP_2) pour 9 métiers data et « tous métiers », sur la région, ses 5 départements et la France métropolitaine ; compétences ROME de chaque métier. Réponses brutes en SQLite, puis tables d'analyse. |
+| 3. Analyse | [`src/analyse_marche.py`](src/analyse_marche.py) | Séries trimestrielles, comparaisons, profil des offres, tension, comparaison profil / ROME ; graphiques, `resultats.json` et CSV pour Power BI. |
 
 Choix à noter :
-- **Collecte quotidienne.** L'API ne renvoie que les offres actives. En la relançant chaque jour, on garde
-  les offres retirées et on mesure leur durée en ligne.
-- **Pièges du repérage de compétences.** « Tableau » (le logiciel) est distingué de « tableau de bord »,
-  et « R » (une seule lettre) n'est retenu que dans un contexte de langage (« Python / R », « RStudio »).
-  Ces cas sont couverts par les tests.
-- **Salaires.** Les libellés mensuels et horaires sont convertis en annuel brut ; les valeurs aberrantes
-  (salaire annuel saisi comme mensuel, par exemple) sont écartées.
+- **Les métiers data sont identifiés par leur code ROME 4.0** (M1419 Data analyst, M1851 Analyste
+  décisionnel BI, M1811 Data engineer, M1405 Data scientist…), vérifiés avec l'API ROME.
+- **Les cumuls sur 12 mois ne sont gardés qu'à partir du 4e trimestre publié** (2021T4) : avant, ils ne
+  couvrent pas une année complète.
+- **Profil des offres pondéré** : les pourcentages par métier sont convertis en nombres d'offres avant
+  d'être additionnés.
+- **Comparaison profil / ROME** : les diplômes cités par le ROME sont écartés ; chaque savoir est rapproché
+  d'une compétence du profil par expressions régulières (`PROFIL_ROME`).
 
-**Outils :** Python (requests, pandas, matplotlib), SQLite, API REST avec OAuth2, expressions régulières,
-pytest, Power BI.
+**Outils :** Python (requests, pandas, matplotlib), SQLite, API REST avec OAuth2, Power BI.
 
 ## Lancer le projet
 
 ```bash
 python -m venv mon_env
-mon_env\Scripts\activate                 # Windows (macOS / Linux : source mon_env/bin/activate)
+source mon_env/Scripts/activate          # Git Bash sous Windows (PowerShell : mon_env\Scripts\activate)
 pip install -r requirements.txt
 
-# Démonstration sans connexion, sur 80 offres fictives
-python src/collecte.py --exemple
-python src/transformation.py
-python src/analyse.py
-pytest -q
-
-# Collecte réelle : identifiants francetravail.io dans un fichier .env (voir .env.example)
-python src/collecte.py
-```
-
-L'inscription à l'API et la collecte automatique chaque jour sont expliquées dans le
-[guide de démarrage](docs/01_demarrage.md).
-
-## Structure
-
-```text
-src/        collecte (API), transformation, analyse, dictionnaire de compétences
-tests/      tests unitaires et chaîne complète sur offres fictives (tests/fixtures)
-reports/    résultats JSON, graphiques, exports Power BI
-docs/       guide de démarrage
-data/       base SQLite locale (non versionnée)
+# Identifiants francetravail.io dans un fichier .env (voir .env.example et docs/01_demarrage.md),
+# avec les API « Marché du travail », « ROME 4.0 - Métiers » et « ROME 4.0 - Compétences ».
+python src/collecte_marche.py            # collecte (reprend les appels manquants ; --tout pour tout refaire)
+python src/analyse_marche.py             # résultats dans reports/marche/
 ```
 
 ## Limites
 
-- Seules les offres diffusées par France Travail et ses partenaires sont couvertes : une partie des
-  recrutements passe par LinkedIn, les cabinets ou les sites des entreprises.
-- Le repérage par mots-clés ne comprend pas le contexte (« SQL apprécié » compte comme « SQL exigé »).
-  Une étape d'extraction par modèle de langage est prévue pour le comparer.
-- Les salaires ne sont indiqués que sur une partie des offres.
+- **Effectifs arrondis à la dizaine** par France Travail (secret statistique) : les petits métiers et les
+  petits départements sont à lire avec prudence.
+- **Demandeurs d'emploi comptés selon le métier recherché**, pas selon leurs compétences réelles.
+- **Tension publiée par grande famille professionnelle** : plusieurs métiers data partagent la même valeur.
+- **Le ROME décrit les métiers, pas les annonces** : la comparaison avec le profil indique une proximité, pas
+  la demande réelle de chaque compétence.
+- Les offres comptées sont celles diffusées par France Travail et ses partenaires.
+
+## Pour aller plus loin
+
+L'API Offres d'emploi de France Travail (texte des annonces) est fermée aux nouveaux utilisateurs depuis
+octobre 2026. Une chaîne d'analyse des annonces est prête (`src/collecte.py`, `src/transformation.py`,
+`src/analyse.py`, testée sur des offres fictives avec `pytest`) : elle mesurera les compétences réellement
+demandées dans les annonces si l'accès est rouvert.
 
 ## Données
 
-[API Offres d'emploi](https://www.data.gouv.fr/dataservices/api-offres-demploi) de France Travail,
-accessible gratuitement après inscription sur [francetravail.io](https://francetravail.io).
+API [Marché du travail](https://www.data.gouv.fr/dataservices/api-marche-du-travail) et
+[ROME 4.0](https://www.data.gouv.fr/fr/dataservices/672cf64aa47b8d4c15d13d58) de France Travail,
+via [francetravail.io](https://francetravail.io). Données publiées le 23 septembre 2026.

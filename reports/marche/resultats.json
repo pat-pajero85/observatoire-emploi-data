@@ -1,0 +1,380 @@
+{
+  "periode_offres": "2026T2",
+  "periode_demandeurs": "2026T2",
+  "annee_tension": "2025",
+  "offres_data_12m_pdl": 1590,
+  "part_offres_data_pour_mille_pdl": 2.25,
+  "part_offres_data_pour_mille_france": 2.65,
+  "evolution_pct": {
+    "data_pdl": {
+      "depuis": "2021T4",
+      "depuis_pct": -5.4,
+      "pic": "2024T3",
+      "depuis_pic_pct": -18.0
+    },
+    "tous_metiers_pdl": {
+      "depuis": "2021T4",
+      "depuis_pct": -14.1,
+      "pic": "2023T3",
+      "depuis_pic_pct": -25.4
+    },
+    "data_france": {
+      "depuis": "2021T4",
+      "depuis_pct": -20.7,
+      "pic": "2023T3",
+      "depuis_pic_pct": -36.2
+    },
+    "tous_metiers_france": {
+      "depuis": "2021T4",
+      "depuis_pct": -13.4,
+      "pic": "2023T3",
+      "depuis_pic_pct": -26.3
+    }
+  },
+  "par_metier": [
+    {
+      "code_rome": "M1811",
+      "metier": "Data engineer",
+      "offres_12m_pdl": 550,
+      "demandeurs_pdl": 80,
+      "demandeurs_par_offre_pdl": 0.15,
+      "offres_12m_france": 9060,
+      "demandeurs_france": 2080,
+      "demandeurs_par_offre_france": 0.23
+    },
+    {
+      "code_rome": "M1403",
+      "metier": "Chargé d'études socio-économiques",
+      "offres_12m_pdl": 350,
+      "demandeurs_pdl": 40,
+      "demandeurs_par_offre_pdl": 0.11,
+      "offres_12m_france": 3670,
+      "demandeurs_france": 990,
+      "demandeurs_par_offre_france": 0.27
+    },
+    {
+      "code_rome": "M1419",
+      "metier": "Data analyst",
+      "offres_12m_pdl": 210,
+      "demandeurs_pdl": 160,
+      "demandeurs_par_offre_pdl": 0.76,
+      "offres_12m_france": 3350,
+      "demandeurs_france": 4760,
+      "demandeurs_par_offre_france": 1.42
+    },
+    {
+      "code_rome": "M1851",
+      "metier": "Analyste décisionnel - BI",
+      "offres_12m_pdl": 200,
+      "demandeurs_pdl": 10,
+      "demandeurs_par_offre_pdl": 0.05,
+      "offres_12m_france": 2580,
+      "demandeurs_france": 350,
+      "demandeurs_par_offre_france": 0.14
+    },
+    {
+      "code_rome": "M1405",
+      "metier": "Data scientist",
+      "offres_12m_pdl": 150,
+      "demandeurs_pdl": 90,
+      "demandeurs_par_offre_pdl": 0.6,
+      "offres_12m_france": 2940,
+      "demandeurs_france": 2870,
+      "demandeurs_par_offre_france": 0.98
+    },
+    {
+      "code_rome": "M1872",
+      "metier": "Consultant décisionnel - BI",
+      "offres_12m_pdl": 50,
+      "demandeurs_pdl": 10,
+      "demandeurs_par_offre_pdl": 0.2,
+      "offres_12m_france": 480,
+      "demandeurs_france": 510,
+      "demandeurs_par_offre_france": 1.06
+    },
+    {
+      "code_rome": "M1414",
+      "metier": "Ingénieur statisticien",
+      "offres_12m_pdl": 40,
+      "demandeurs_pdl": 20,
+      "demandeurs_par_offre_pdl": 0.5,
+      "offres_12m_france": 550,
+      "demandeurs_france": 380,
+      "demandeurs_par_offre_france": 0.69
+    },
+    {
+      "code_rome": "M1824",
+      "metier": "Développeur décisionnel - BI",
+      "offres_12m_pdl": 30,
+      "demandeurs_pdl": 10,
+      "demandeurs_par_offre_pdl": 0.33,
+      "offres_12m_france": 390,
+      "demandeurs_france": 160,
+      "demandeurs_par_offre_france": 0.41
+    },
+    {
+      "code_rome": "M1423",
+      "metier": "Chief Data Officer",
+      "offres_12m_pdl": 10,
+      "demandeurs_pdl": 0,
+      "demandeurs_par_offre_pdl": 0.0,
+      "offres_12m_france": 200,
+      "demandeurs_france": 100,
+      "demandeurs_par_offre_france": 0.5
+    }
+  ],
+  "par_departement": [
+    {
+      "code_dep": "44",
+      "offres_data": 1080,
+      "offres_tous_metiers": 299440,
+      "departement": "Loire-Atlantique",
+      "part_data_pour_mille": 3.61,
+      "part_des_offres_data_regionales_pct": 68.4
+    },
+    {
+      "code_dep": "49",
+      "offres_data": 200,
+      "offres_tous_metiers": 133470,
+      "departement": "Maine-et-Loire",
+      "part_data_pour_mille": 1.5,
+      "part_des_offres_data_regionales_pct": 12.7
+    },
+    {
+      "code_dep": "72",
+      "offres_data": 120,
+      "offres_tous_metiers": 73860,
+      "departement": "Sarthe",
+      "part_data_pour_mille": 1.62,
+      "part_des_offres_data_regionales_pct": 7.6
+    },
+    {
+      "code_dep": "85",
+      "offres_data": 120,
+      "offres_tous_metiers": 141840,
+      "departement": "Vendée",
+      "part_data_pour_mille": 0.85,
+      "part_des_offres_data_regionales_pct": 7.6
+    },
+    {
+      "code_dep": "53",
+      "offres_data": 60,
+      "offres_tous_metiers": 56090,
+      "departement": "Mayenne",
+      "part_data_pour_mille": 1.07,
+      "part_des_offres_data_regionales_pct": 3.8
+    }
+  ],
+  "profil_offres_data_pdl": {
+    "contrat": {
+      "CDI": 86.0,
+      "Autres (intérim, emplois aidés, apprentissage)": 6.4,
+      "CDD > 6 mois": 5.5,
+      "CDD de 1 à 6 mois": 2.1,
+      "CDD < 1 mois": 0.0
+    },
+    "formation": {
+      ">= Bac + 5": 53.1,
+      "bac+3 / bac+4": 23.3,
+      "Bac + 2": 16.5,
+      "Bac": 7.2,
+      "< CAP-BEP": 0.0,
+      "CAP-BEP": 0.0
+    }
+  },
+  "tension": [
+    {
+      "code_rome": "M1419",
+      "metier": "Data analyst",
+      "tension_pdl": 4,
+      "tension_france": 2,
+      "manque_main_oeuvre_pdl": 5
+    },
+    {
+      "code_rome": "M1851",
+      "metier": "Analyste décisionnel - BI",
+      "tension_pdl": 5,
+      "tension_france": 4,
+      "manque_main_oeuvre_pdl": 4
+    },
+    {
+      "code_rome": "M1824",
+      "metier": "Développeur décisionnel - BI",
+      "tension_pdl": 5,
+      "tension_france": 4,
+      "manque_main_oeuvre_pdl": 4
+    },
+    {
+      "code_rome": "M1872",
+      "metier": "Consultant décisionnel - BI",
+      "tension_pdl": 5,
+      "tension_france": 4,
+      "manque_main_oeuvre_pdl": 5
+    },
+    {
+      "code_rome": "M1811",
+      "metier": "Data engineer",
+      "tension_pdl": 5,
+      "tension_france": 4,
+      "manque_main_oeuvre_pdl": 5
+    },
+    {
+      "code_rome": "M1405",
+      "metier": "Data scientist",
+      "tension_pdl": 4,
+      "tension_france": 2,
+      "manque_main_oeuvre_pdl": 5
+    },
+    {
+      "code_rome": "M1414",
+      "metier": "Ingénieur statisticien",
+      "tension_pdl": 4,
+      "tension_france": 2,
+      "manque_main_oeuvre_pdl": 5
+    },
+    {
+      "code_rome": "M1403",
+      "metier": "Chargé d'études socio-économiques",
+      "tension_pdl": 4,
+      "tension_france": 2,
+      "manque_main_oeuvre_pdl": 5
+    },
+    {
+      "code_rome": "M1423",
+      "metier": "Chief Data Officer",
+      "tension_pdl": 4,
+      "tension_france": 2,
+      "manque_main_oeuvre_pdl": 5
+    },
+    {
+      "code_rome": "CUMUL",
+      "metier": "Tous métiers",
+      "tension_pdl": 4,
+      "tension_france": 3,
+      "manque_main_oeuvre_pdl": 3
+    }
+  ],
+  "profil_vs_rome": {
+    "Data analyst": {
+      "couverture_pct": 87,
+      "nb_savoirs": 15,
+      "a_acquerir": [
+        "Planification média",
+        "Principes de rédaction du plan média"
+      ]
+    },
+    "Chief Data Officer": {
+      "couverture_pct": 67,
+      "nb_savoirs": 18,
+      "a_acquerir": [
+        "Bonnes connaissances des techniques de gestion des données et programmation informatique",
+        "Connaissance des réglementations sur la protection des données",
+        "Esprit d'initiative",
+        "Optimisation de stockage de données",
+        "Protection des données numériques",
+        "Sécurité des données"
+      ]
+    },
+    "Analyste décisionnel - BI": {
+      "couverture_pct": 64,
+      "nb_savoirs": 11,
+      "a_acquerir": [
+        "Conformité réglementaire",
+        "Gestion de la performance d'entreprise",
+        "Planification stratégique",
+        "Principes d'optimisation des coûts"
+      ]
+    },
+    "Ingénieur statisticien": {
+      "couverture_pct": 64,
+      "nb_savoirs": 11,
+      "a_acquerir": [
+        "Algorithmique",
+        "Analyse de l'audience cible",
+        "Méthodes de quantification",
+        "Planification d'expériences"
+      ]
+    },
+    "Data scientist": {
+      "couverture_pct": 50,
+      "nb_savoirs": 22,
+      "a_acquerir": [
+        "Data engineer",
+        "Economie du développement durable",
+        "Gestion budgétaire",
+        "Gestion de la relation client (CRM)",
+        "Java",
+        "Langage C++",
+        "Modélisation et simulation",
+        "Modélisation économique",
+        "Méthodes de prospective",
+        "Système d'exploitation Unix",
+        "Système d'exploitation Windows"
+      ]
+    },
+    "Consultant décisionnel - BI": {
+      "couverture_pct": 47,
+      "nb_savoirs": 19,
+      "a_acquerir": [
+        "Documentation technique pour les systèmes BI",
+        "Evaluation des besoins des utilisateurs",
+        "Leadership en gestion de projet",
+        "Modélisation informatique",
+        "Méthodes d'analyse (systémique, fonctionnelle, de risques, ...)",
+        "Méthodologie SAFe",
+        "Optimisation de la performance des systèmes BI",
+        "Progiciels de gestion intégrée d'entreprise (ERP)",
+        "Support technique aux utilisateurs de BI",
+        "Veille technologique en BI"
+      ]
+    },
+    "Développeur décisionnel - BI": {
+      "couverture_pct": 45,
+      "nb_savoirs": 20,
+      "a_acquerir": [
+        "Analyse des besoins des utilisateurs pour les solutions BI",
+        "Documentation technique des équipements",
+        "HTML",
+        "Java",
+        "Maintenance et mise à jour des solutions BI existantes",
+        "Modélisation informatique",
+        "Optimisation de la performance des systèmes BI",
+        "Programmation logicielle",
+        "Règlement Général européen sur la Protection des Données (RGPD)",
+        "Systèmes automatisés",
+        "Systèmes d'exploitation informatique"
+      ]
+    },
+    "Chargé d'études socio-économiques": {
+      "couverture_pct": 43,
+      "nb_savoirs": 14,
+      "a_acquerir": [
+        "Conception et analyse d'enquête",
+        "Economie",
+        "Maîtrise des modèles mathématiques, modélisation",
+        "Modélisation économique",
+        "Méthodes de prospective",
+        "Normes rédactionnelles",
+        "Socio-économie",
+        "Stratégies de communication digitale"
+      ]
+    },
+    "Data engineer": {
+      "couverture_pct": 33,
+      "nb_savoirs": 15,
+      "a_acquerir": [
+        "Cryptologie",
+        "Data engineer",
+        "Déploiement de services cloud (cloud computing)",
+        "Gestion des risques (Risk Management)",
+        "Java",
+        "Maîtrise d'un outil de gestion de flux (Kafka, Flink…)",
+        "Modèle informatique client-serveur",
+        "Modélisation informatique",
+        "Programmation logicielle",
+        "Système d'exploitation Linux"
+      ]
+    }
+  },
+  "note": "Effectifs arrondis à la dizaine par France Travail (secret statistique). La tension est publiée par grande famille professionnelle : plusieurs métiers partagent la même valeur."
+}

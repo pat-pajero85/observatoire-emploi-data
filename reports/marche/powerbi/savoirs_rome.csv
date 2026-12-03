@@ -1,0 +1,146 @@
+﻿activite;groupe;type;code;libelle;metier;dans_mon_profil
+M1419;Toutes;SAVOIR;113798;Programmation en Python;Data analyst;Python
+M1419;Toutes;SAVOIR;100113;Logiciels de gestion de base de données;Data analyst;SQL / bases de données
+M1419;Toutes;SAVOIR;115921;Big data Analytics;Data analyst;Big data (Spark, Hadoop, BigQuery)
+M1419;Toutes;SAVOIR;123284;Statistiques appliquées;Data analyst;Statistiques
+M1419;Toutes;SAVOIR;101400;Econométrie;Data analyst;Statistiques
+M1419;Toutes;SAVOIR;120532;Planification média;Data analyst;
+M1419;Toutes;SAVOIR;492631;Conception de tableaux de bord de gestion;Data analyst;Power BI / BI / tableaux de bord
+M1419;Toutes;SAVOIR;113255;Utilisation d'outils Business Intelligence (BI) - Informatique décisionnelle;Data analyst;Power BI / BI / tableaux de bord
+M1419;Toutes;SAVOIR;479840;Analyse de données client;Data analyst;Analyse de données
+M1419;Toutes;SAVOIR;480869;Machine Learning;Data analyst;Machine learning / IA
+M1419;Toutes;SAVOIR;116314;MySQL;Data analyst;SQL / bases de données
+M1419;Toutes;SAVOIR;103026;Principes de rédaction du plan média;Data analyst;
+M1419;Toutes;SAVOIR;491983;Analyse de données programmatiques;Data analyst;Analyse de données
+M1419;Toutes;SAVOIR;478203;Analyse de données opérationnelles;Data analyst;Analyse de données
+M1419;Toutes;SAVOIR;499066;Utilisation de logiciels d'analyse statistique;Data analyst;Statistiques
+M1851;Toutes;SAVOIR;476781;Planification stratégique;Analyste décisionnel - BI;
+M1851;Toutes;SAVOIR;481236;Analyse prédictive;Analyste décisionnel - BI;Machine learning / IA
+M1851;Toutes;SAVOIR;404053;Systèmes de gestion de base de données;Analyste décisionnel - BI;SQL / bases de données
+M1851;Toutes;SAVOIR;124696;Conformité réglementaire;Analyste décisionnel - BI;
+M1851;Toutes;SAVOIR;481235;Développement de tableaux de bord;Analyste décisionnel - BI;Power BI / BI / tableaux de bord
+M1851;Toutes;SAVOIR;481237;Gestion de la performance d'entreprise;Analyste décisionnel - BI;
+M1851;Toutes;SAVOIR;109794;Intelligence artificielle;Analyste décisionnel - BI;Machine learning / IA
+M1851;Toutes;SAVOIR;117218;Application des méthodes de machine learning dans BI;Analyste décisionnel - BI;Machine learning / IA
+M1851;Toutes;SAVOIR;110117;Principes d'optimisation des coûts;Analyste décisionnel - BI;
+M1851;Toutes;SAVOIR;113255;Utilisation d'outils Business Intelligence (BI) - Informatique décisionnelle;Analyste décisionnel - BI;Power BI / BI / tableaux de bord
+M1851;Toutes;SAVOIR;101315;Analyse de données expérimentales;Analyste décisionnel - BI;Analyse de données
+M1824;Toutes;SAVOIR;102732;Langages de programmation informatique;Développeur décisionnel - BI;Python
+M1824;Toutes;SAVOIR;109779;Modélisation informatique;Développeur décisionnel - BI;
+M1824;Toutes;SAVOIR;117218;Application des méthodes de machine learning dans BI;Développeur décisionnel - BI;Machine learning / IA
+M1824;Toutes;SAVOIR;120803;Programmation logicielle;Développeur décisionnel - BI;
+M1824;Toutes;SAVOIR;113255;Utilisation d'outils Business Intelligence (BI) - Informatique décisionnelle;Développeur décisionnel - BI;Power BI / BI / tableaux de bord
+M1824;Toutes;SAVOIR;113277;Méthode AGILE;Développeur décisionnel - BI;Méthode agile
+M1824;Toutes;SAVOIR;102788;HTML;Développeur décisionnel - BI;
+M1824;Toutes;SAVOIR;113798;Programmation en Python;Développeur décisionnel - BI;Python
+M1824;Toutes;SAVOIR;124809;Documentation technique des équipements;Développeur décisionnel - BI;
+M1824;Toutes;SAVOIR;119308;Règlement Général européen sur la Protection des Données (RGPD);Développeur décisionnel - BI;
+M1824;Toutes;SAVOIR;113658;Systèmes automatisés;Développeur décisionnel - BI;
+M1824;Toutes;SAVOIR;479210;Analyse des besoins des utilisateurs pour les solutions BI;Développeur décisionnel - BI;
+M1824;Toutes;SAVOIR;479203;Développement de scripts pour l'automatisation des processus;Développeur décisionnel - BI;Préparation et intégration de données (ETL, Airflow)
+M1824;Toutes;SAVOIR;109854;Systèmes d'exploitation informatique;Développeur décisionnel - BI;
+M1824;Toutes;SAVOIR;109870;Java;Développeur décisionnel - BI;
+M1824;Toutes;SAVOIR;479202;Intégration de données provenant de diverses sources;Développeur décisionnel - BI;Préparation et intégration de données (ETL, Airflow)
+M1824;Toutes;SAVOIR;479205;Optimisation de la performance des systèmes BI;Développeur décisionnel - BI;
+M1824;Toutes;SAVOIR;479209;Maintenance et mise à jour des solutions BI existantes;Développeur décisionnel - BI;
+M1824;Toutes;SAVOIR;119702;Techniques d'exploration de données (data mining);Développeur décisionnel - BI;Machine learning / IA
+M1824;Toutes;SAVOIR;101315;Analyse de données expérimentales;Développeur décisionnel - BI;Analyse de données
+M1872;Principales;SAVOIR;100113;Logiciels de gestion de base de données;Consultant décisionnel - BI;SQL / bases de données
+M1872;Principales;SAVOIR;109779;Modélisation informatique;Consultant décisionnel - BI;
+M1872;Toutes;SAVOIR;480388;Visualisation de données;Consultant décisionnel - BI;Data visualisation
+M1872;Toutes;SAVOIR;496412;Optimisation des processus décisionnels;Consultant décisionnel - BI;Power BI / BI / tableaux de bord
+M1872;Toutes;SAVOIR;404053;Systèmes de gestion de base de données;Consultant décisionnel - BI;SQL / bases de données
+M1872;Toutes;SAVOIR;494915;Gestion de projets décisionnels;Consultant décisionnel - BI;Power BI / BI / tableaux de bord
+M1872;Toutes;SAVOIR;495669;Intégration de données;Consultant décisionnel - BI;Préparation et intégration de données (ETL, Airflow)
+M1872;Toutes;SAVOIR;495755;Leadership en gestion de projet;Consultant décisionnel - BI;
+M1872;Toutes;SAVOIR;104418;Méthodes d'analyse (systémique, fonctionnelle, de risques, ...);Consultant décisionnel - BI;
+M1872;Toutes;SAVOIR;109794;Intelligence artificielle;Consultant décisionnel - BI;Machine learning / IA
+M1872;Toutes;SAVOIR;117218;Application des méthodes de machine learning dans BI;Consultant décisionnel - BI;Machine learning / IA
+M1872;Toutes;SAVOIR;200036;Méthodologie SAFe;Consultant décisionnel - BI;
+M1872;Toutes;SAVOIR;494251;Evaluation des besoins des utilisateurs;Consultant décisionnel - BI;
+M1872;Toutes;SAVOIR;499435;Veille technologique en BI;Consultant décisionnel - BI;
+M1872;Toutes;SAVOIR;497719;Support technique aux utilisateurs de BI;Consultant décisionnel - BI;
+M1872;Toutes;SAVOIR;494063;Documentation technique pour les systèmes BI;Consultant décisionnel - BI;
+M1872;Toutes;SAVOIR;481236;Analyse prédictive;Consultant décisionnel - BI;Machine learning / IA
+M1872;Toutes;SAVOIR;121126;Progiciels de gestion intégrée d'entreprise (ERP);Consultant décisionnel - BI;
+M1872;Toutes;SAVOIR;479205;Optimisation de la performance des systèmes BI;Consultant décisionnel - BI;
+M1811;Toutes;SAVOIR;110150;Anglais technique;Data engineer;Anglais
+M1811;Toutes;SAVOIR;113798;Programmation en Python;Data engineer;Python
+M1811;Toutes;SAVOIR;119314;Cryptologie;Data engineer;
+M1811;Toutes;SAVOIR;109779;Modélisation informatique;Data engineer;
+M1811;Toutes;SAVOIR;404121;Data engineer;Data engineer;
+M1811;Toutes;SAVOIR;118428;Modèle informatique client-serveur;Data engineer;
+M1811;Toutes;SAVOIR;404054;Maîtrise d'un outil de gestion de flux (Kafka, Flink…);Data engineer;
+M1811;Toutes;SAVOIR;109794;Intelligence artificielle;Data engineer;Machine learning / IA
+M1811;Toutes;SAVOIR;120803;Programmation logicielle;Data engineer;
+M1811;Toutes;SAVOIR;117221;Technologies HADOOP;Data engineer;Big data (Spark, Hadoop, BigQuery)
+M1811;Toutes;SAVOIR;113255;Utilisation d'outils Business Intelligence (BI) - Informatique décisionnelle;Data engineer;Power BI / BI / tableaux de bord
+M1811;Toutes;SAVOIR;121066;Gestion des risques (Risk Management);Data engineer;
+M1811;Toutes;SAVOIR;109870;Java;Data engineer;
+M1811;Toutes;SAVOIR;116349;Déploiement de services cloud (cloud computing);Data engineer;
+M1811;Toutes;SAVOIR;109763;Système d'exploitation Linux;Data engineer;
+M1405;Toutes;SAVOIR;102216;Gestion budgétaire;Data scientist;
+M1405;Toutes;SAVOIR;115914;Economie du développement durable;Data scientist;
+M1405;Toutes;SAVOIR;102732;Langages de programmation informatique;Data scientist;Python
+M1405;Toutes;SAVOIR;115921;Big data Analytics;Data scientist;Big data (Spark, Hadoop, BigQuery)
+M1405;Toutes;SAVOIR;109532;Méthodes de prospective;Data scientist;
+M1405;Toutes;SAVOIR;117218;Application des méthodes de machine learning dans BI;Data scientist;Machine learning / IA
+M1405;Toutes;SAVOIR;117221;Technologies HADOOP;Data scientist;Big data (Spark, Hadoop, BigQuery)
+M1405;Toutes;SAVOIR;113255;Utilisation d'outils Business Intelligence (BI) - Informatique décisionnelle;Data scientist;Power BI / BI / tableaux de bord
+M1405;Toutes;SAVOIR;104564;Langage C++;Data scientist;
+M1405;Toutes;SAVOIR;499066;Utilisation de logiciels d'analyse statistique;Data scientist;Statistiques
+M1405;Toutes;SAVOIR;113798;Programmation en Python;Data scientist;Python
+M1405;Toutes;SAVOIR;100113;Logiciels de gestion de base de données;Data scientist;SQL / bases de données
+M1405;Toutes;SAVOIR;101397;Modélisation et simulation;Data scientist;
+M1405;Toutes;SAVOIR;404121;Data engineer;Data scientist;
+M1405;Toutes;SAVOIR;120743;Système de Gestion de Bases de Données (SGBD);Data scientist;SQL / bases de données
+M1405;Toutes;SAVOIR;109870;Java;Data scientist;
+M1405;Toutes;SAVOIR;109365;Modélisation économique;Data scientist;
+M1405;Toutes;SAVOIR;117685;Modélisation statistique;Data scientist;Statistiques
+M1405;Toutes;SAVOIR;109758;Système d'exploitation Unix;Data scientist;
+M1405;Toutes;SAVOIR;116414;Gestion de la relation client (CRM);Data scientist;
+M1405;Toutes;SAVOIR;109764;Système d'exploitation Windows;Data scientist;
+M1405;Toutes;SAVOIR;101315;Analyse de données expérimentales;Data scientist;Analyse de données
+M1414;Principales;SAVOIR;480388;Visualisation de données;Ingénieur statisticien;Data visualisation
+M1414;Principales;SAVOIR;113255;Utilisation d'outils Business Intelligence (BI) - Informatique décisionnelle;Ingénieur statisticien;Power BI / BI / tableaux de bord
+M1414;Toutes;SAVOIR;481236;Analyse prédictive;Ingénieur statisticien;Machine learning / IA
+M1414;Toutes;SAVOIR;481979;Analyse de la variance;Ingénieur statisticien;Statistiques
+M1414;Toutes;SAVOIR;481976;Analyse de régression;Ingénieur statisticien;Statistiques
+M1414;Toutes;SAVOIR;125870;Théorie des probabilités;Ingénieur statisticien;Statistiques
+M1414;Toutes;SAVOIR;109531;Algorithmique;Ingénieur statisticien;
+M1414;Toutes;SAVOIR;103027;Analyse de l'audience cible;Ingénieur statisticien;
+M1414;Toutes;SAVOIR;476762;Planification d'expériences;Ingénieur statisticien;
+M1414;Toutes;SAVOIR;499066;Utilisation de logiciels d'analyse statistique;Ingénieur statisticien;Statistiques
+M1414;Toutes;SAVOIR;103236;Méthodes de quantification;Ingénieur statisticien;
+M1403;Toutes;SAVOIR;115919;Stratégies de communication digitale;Chargé d'études socio-économiques;
+M1403;Toutes;SAVOIR;102226;Normes rédactionnelles;Chargé d'études socio-économiques;
+M1403;Toutes;SAVOIR;511801;Outils de datavisualisation;Chargé d'études socio-économiques;Data visualisation
+M1403;Toutes;SAVOIR;109532;Méthodes de prospective;Chargé d'études socio-économiques;
+M1403;Toutes;SAVOIR;109794;Intelligence artificielle;Chargé d'études socio-économiques;Machine learning / IA
+M1403;Toutes;SAVOIR;115836;Conception et analyse d'enquête;Chargé d'études socio-économiques;
+M1403;Toutes;SAVOIR;108030;Socio-économie;Chargé d'études socio-économiques;
+M1403;Toutes;SAVOIR;499066;Utilisation de logiciels d'analyse statistique;Chargé d'études socio-économiques;Statistiques
+M1403;Toutes;SAVOIR;108302;Economie;Chargé d'études socio-économiques;
+M1403;Toutes;SAVOIR;100113;Logiciels de gestion de base de données;Chargé d'études socio-économiques;SQL / bases de données
+M1403;Toutes;SAVOIR;109365;Modélisation économique;Chargé d'études socio-économiques;
+M1403;Toutes;SAVOIR;117685;Modélisation statistique;Chargé d'études socio-économiques;Statistiques
+M1403;Toutes;SAVOIR;492154;Analyse statistique;Chargé d'études socio-économiques;Statistiques
+M1403;Toutes;SAVOIR;403125;Maîtrise des modèles mathématiques, modélisation;Chargé d'études socio-économiques;
+M1423;Toutes;SAVOIR;480388;Visualisation de données;Chief Data Officer;Data visualisation
+M1423;Toutes;SAVOIR;494626;Gestion de bases de données;Chief Data Officer;SQL / bases de données
+M1423;Toutes;SAVOIR;494131;Esprit d'initiative;Chief Data Officer;
+M1423;Toutes;SAVOIR;404558;Bonnes connaissances des techniques de gestion des données et programmation informatique;Chief Data Officer;
+M1423;Toutes;SAVOIR;495669;Intégration de données;Chief Data Officer;Préparation et intégration de données (ETL, Airflow)
+M1423;Toutes;SAVOIR;493442;Connaissance des réglementations sur la protection des données;Chief Data Officer;
+M1423;Toutes;SAVOIR;496267;Nettoyage de données;Chief Data Officer;Préparation et intégration de données (ETL, Airflow)
+M1423;Toutes;SAVOIR;495763;Machine learning pour l'analyse prédictive;Chief Data Officer;Machine learning / IA
+M1423;Toutes;SAVOIR;493940;Développement de pipelines de données;Chief Data Officer;Préparation et intégration de données (ETL, Airflow)
+M1423;Toutes;SAVOIR;496181;Mise en place de data warehouses;Chief Data Officer;Préparation et intégration de données (ETL, Airflow)
+M1423;Toutes;SAVOIR;481235;Développement de tableaux de bord;Chief Data Officer;Power BI / BI / tableaux de bord
+M1423;Toutes;SAVOIR;477843;Sécurité des données;Chief Data Officer;
+M1423;Toutes;SAVOIR;113255;Utilisation d'outils Business Intelligence (BI) - Informatique décisionnelle;Chief Data Officer;Power BI / BI / tableaux de bord
+M1423;Toutes;SAVOIR;124908;Protection des données numériques;Chief Data Officer;
+M1423;Toutes;SAVOIR;491943;Administration de bases de données;Chief Data Officer;SQL / bases de données
+M1423;Toutes;SAVOIR;477094;Analyse statistique avancée;Chief Data Officer;Statistiques
+M1423;Toutes;SAVOIR;496360;Optimisation de stockage de données;Chief Data Officer;
+M1423;Toutes;SAVOIR;113277;Méthode AGILE;Chief Data Officer;Méthode agile
