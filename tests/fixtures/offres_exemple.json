@@ -1,0 +1,2562 @@
+[
+ {
+  "id": "FICT0000",
+  "intitule": "Chargé de projet supply chain H/F",
+  "description": "Entreprise fictive n° 0 recherche un(e) chargé de projet supply chain. Vous maîtrisez SQL, Python, Power BI et ETL. Télétravail possible 2 jours par semaine. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-08T09:00:00.000Z",
+  "dateActualisation": "2026-11-08T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "44 - ST NAZAIRE",
+   "codePostal": "44600",
+   "latitude": 47.273,
+   "longitude": -2.213
+  },
+  "romeCode": "N1301",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 0"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "commentaire": "Selon profil"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0000"
+  }
+ },
+ {
+  "id": "FICT0001",
+  "intitule": "Data Analyst H/F",
+  "description": "Entreprise fictive n° 1 recherche un(e) data analyst. Vous maîtrisez Python, SQL, Power BI et statistiques. Télétravail possible 2 jours par semaine. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-20T09:00:00.000Z",
+  "dateActualisation": "2026-11-20T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "44 - NANTES",
+   "codePostal": "44000",
+   "latitude": 47.218,
+   "longitude": -1.553
+  },
+  "romeCode": "M1403",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 1"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Banque",
+  "salaire": {
+   "libelle": "Mensuel de 2800.0 Euros à 3200.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0001"
+  }
+ },
+ {
+  "id": "FICT0002",
+  "intitule": "Contrôleur de gestion H/F",
+  "description": "Entreprise fictive n° 2 recherche un(e) contrôleur de gestion. Vous maîtrisez Excel, SAP et Power BI. Télétravail possible 2 jours par semaine. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-26T09:00:00.000Z",
+  "dateActualisation": "2026-11-26T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - LAVAL",
+   "codePostal": "53000",
+   "latitude": 48.073,
+   "longitude": -0.77
+  },
+  "romeCode": "M1204",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 2"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "libelle": "Horaire de 13.5 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0002"
+  }
+ },
+ {
+  "id": "FICT0003",
+  "intitule": "Consultant BI / Power BI H/F",
+  "description": "Entreprise fictive n° 3 recherche un(e) consultant bi / power bi. Vous maîtrisez Power BI, DAX, SQL Server et modélisation de données. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-03T09:00:00.000Z",
+  "dateActualisation": "2026-11-03T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - CHOLET",
+   "codePostal": "49300",
+   "latitude": 47.06,
+   "longitude": -0.879
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 3"
+  },
+  "typeContrat": "MIS",
+  "typeContratLibelle": "Mission intérimaire - 6 Mois",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "libelle": "Horaire de 13.5 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0003"
+  }
+ },
+ {
+  "id": "FICT0004",
+  "intitule": "Business Analyst H/F",
+  "description": "Entreprise fictive n° 4 recherche un(e) business analyst. Vous maîtrisez SQL, Jira, méthode agile et anglais. Télétravail possible 2 jours par semaine. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-18T09:00:00.000Z",
+  "dateActualisation": "2026-11-18T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - LAVAL",
+   "codePostal": "53000",
+   "latitude": 48.073,
+   "longitude": -0.77
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 4"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "commentaire": "Selon profil"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0004"
+  }
+ },
+ {
+  "id": "FICT0005",
+  "intitule": "Chargé de projet supply chain H/F",
+  "description": "Entreprise fictive n° 5 recherche un(e) chargé de projet supply chain. Vous maîtrisez SQL, Python, Power BI et ETL. Poste en présentiel. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-02T09:00:00.000Z",
+  "dateActualisation": "2026-11-02T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - CHATEAU GONTIER",
+   "codePostal": "53200",
+   "latitude": 47.828,
+   "longitude": -0.703
+  },
+  "romeCode": "N1301",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 5"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Industrie agroalimentaire",
+  "salaire": {
+   "libelle": "Annuel de 40000.0 Euros à 48000.0 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0005"
+  }
+ },
+ {
+  "id": "FICT0006",
+  "intitule": "Développeur décisionnel H/F",
+  "description": "Entreprise fictive n° 6 recherche un(e) développeur décisionnel. Vous maîtrisez SQL, Talend, entrepôt de données et Qlik Sense. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-27T09:00:00.000Z",
+  "dateActualisation": "2026-11-27T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "44 - ST NAZAIRE",
+   "codePostal": "44600",
+   "latitude": 47.273,
+   "longitude": -2.213
+  },
+  "romeCode": "M1805",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 6"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "libelle": "Horaire de 13.5 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0006"
+  }
+ },
+ {
+  "id": "FICT0007",
+  "intitule": "Développeur décisionnel H/F",
+  "description": "Entreprise fictive n° 7 recherche un(e) développeur décisionnel. Vous maîtrisez SQL, Talend, entrepôt de données et Qlik Sense. Poste en présentiel. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-03T09:00:00.000Z",
+  "dateActualisation": "2026-11-03T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - LAVAL",
+   "codePostal": "53000",
+   "latitude": 48.073,
+   "longitude": -0.77
+  },
+  "romeCode": "M1805",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 7"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Banque",
+  "salaire": {
+   "libelle": "Mensuel de 2400.0 Euros sur 13.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0007"
+  }
+ },
+ {
+  "id": "FICT0008",
+  "intitule": "Contrôleur de gestion H/F",
+  "description": "Entreprise fictive n° 8 recherche un(e) contrôleur de gestion. Vous maîtrisez Excel, SAP et Power BI. Poste en présentiel. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-23T09:00:00.000Z",
+  "dateActualisation": "2026-11-23T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "72 - LE MANS",
+   "codePostal": "72000",
+   "latitude": 48.006,
+   "longitude": 0.199
+  },
+  "romeCode": "M1204",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 8"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Industrie agroalimentaire",
+  "salaire": {
+   "libelle": "Horaire de 13.5 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0008"
+  }
+ },
+ {
+  "id": "FICT0009",
+  "intitule": "Développeur décisionnel H/F",
+  "description": "Entreprise fictive n° 9 recherche un(e) développeur décisionnel. Vous maîtrisez SQL, Talend, entrepôt de données et Qlik Sense. Télétravail possible 2 jours par semaine. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-03T09:00:00.000Z",
+  "dateActualisation": "2026-11-03T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "44 - NANTES",
+   "codePostal": "44000",
+   "latitude": 47.218,
+   "longitude": -1.553
+  },
+  "romeCode": "M1805",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 9"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Mensuel de 2400.0 Euros sur 13.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0009"
+  }
+ },
+ {
+  "id": "FICT0010",
+  "intitule": "Chargé de reporting H/F",
+  "description": "Entreprise fictive n° 10 recherche un(e) chargé de reporting. Vous maîtrisez Excel, VBA et Power BI. Poste en présentiel. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-24T09:00:00.000Z",
+  "dateActualisation": "2026-11-24T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "85 - LA ROCHE SUR YON",
+   "codePostal": "85000",
+   "latitude": 46.67,
+   "longitude": -1.426
+  },
+  "romeCode": "M1205",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 10"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Mensuel de 2800.0 Euros à 3200.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0010"
+  }
+ },
+ {
+  "id": "FICT0011",
+  "intitule": "Data Scientist H/F",
+  "description": "Entreprise fictive n° 11 recherche un(e) data scientist. Vous maîtrisez Python, machine learning, scikit-learn et anglais. Télétravail possible 2 jours par semaine. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-16T09:00:00.000Z",
+  "dateActualisation": "2026-11-16T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - CHOLET",
+   "codePostal": "49300",
+   "latitude": 47.06,
+   "longitude": -0.879
+  },
+  "romeCode": "M1403",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 11"
+  },
+  "typeContrat": "MIS",
+  "typeContratLibelle": "Mission intérimaire - 6 Mois",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Banque",
+  "salaire": {
+   "commentaire": "Selon profil"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0011"
+  }
+ },
+ {
+  "id": "FICT0012",
+  "intitule": "Chargé de projet supply chain H/F",
+  "description": "Entreprise fictive n° 12 recherche un(e) chargé de projet supply chain. Vous maîtrisez SQL, Python, Power BI et ETL. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-03T09:00:00.000Z",
+  "dateActualisation": "2026-11-03T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - ANGERS",
+   "codePostal": "49000",
+   "latitude": 47.478,
+   "longitude": -0.563
+  },
+  "romeCode": "N1301",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 12"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "libelle": "Annuel de 28000 Euros"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0012"
+  }
+ },
+ {
+  "id": "FICT0013",
+  "intitule": "Data Steward H/F",
+  "description": "Entreprise fictive n° 13 recherche un(e) data steward. Vous maîtrisez gouvernance, qualité des données et RGPD. Poste en présentiel. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-29T09:00:00.000Z",
+  "dateActualisation": "2026-11-29T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "44 - NANTES",
+   "codePostal": "44000",
+   "latitude": 47.218,
+   "longitude": -1.553
+  },
+  "romeCode": "M1801",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 13"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Industrie agroalimentaire",
+  "salaire": {
+   "libelle": "Horaire de 13.5 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0013"
+  }
+ },
+ {
+  "id": "FICT0014",
+  "intitule": "Data Engineer (F/H)",
+  "description": "Entreprise fictive n° 14 recherche un(e) data engineer (f/h). Vous maîtrisez Python, Spark, Airflow, AWS et dbt. Poste en présentiel. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-24T09:00:00.000Z",
+  "dateActualisation": "2026-11-24T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "72 - LE MANS",
+   "codePostal": "72000",
+   "latitude": 48.006,
+   "longitude": 0.199
+  },
+  "romeCode": "M1805",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 14"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Industrie agroalimentaire",
+  "salaire": {
+   "libelle": "Annuel de 32000.0 Euros à 38000.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0014"
+  }
+ },
+ {
+  "id": "FICT0015",
+  "intitule": "Chargé de projet supply chain H/F",
+  "description": "Entreprise fictive n° 15 recherche un(e) chargé de projet supply chain. Vous maîtrisez SQL, Python, Power BI et ETL. Télétravail possible 2 jours par semaine. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-07T09:00:00.000Z",
+  "dateActualisation": "2026-11-07T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - LAVAL",
+   "codePostal": "53000",
+   "latitude": 48.073,
+   "longitude": -0.77
+  },
+  "romeCode": "N1301",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 15"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Industrie agroalimentaire",
+  "salaire": {
+   "libelle": "Annuel de 32000.0 Euros à 38000.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0015"
+  }
+ },
+ {
+  "id": "FICT0016",
+  "intitule": "Business Analyst H/F",
+  "description": "Entreprise fictive n° 16 recherche un(e) business analyst. Vous maîtrisez SQL, Jira, méthode agile et anglais. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-12T09:00:00.000Z",
+  "dateActualisation": "2026-11-12T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - CHATEAU GONTIER",
+   "codePostal": "53200",
+   "latitude": 47.828,
+   "longitude": -0.703
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 16"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Banque",
+  "salaire": {
+   "commentaire": "Selon profil"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0016"
+  }
+ },
+ {
+  "id": "FICT0017",
+  "intitule": "Business Analyst H/F",
+  "description": "Entreprise fictive n° 0 recherche un(e) business analyst. Vous maîtrisez SQL, Jira, méthode agile et anglais. Poste en présentiel. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-03T09:00:00.000Z",
+  "dateActualisation": "2026-11-03T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "44 - ST NAZAIRE",
+   "codePostal": "44600",
+   "latitude": 47.273,
+   "longitude": -2.213
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 0"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Annuel de 32000.0 Euros à 38000.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0017"
+  }
+ },
+ {
+  "id": "FICT0018",
+  "intitule": "Data Steward H/F",
+  "description": "Entreprise fictive n° 1 recherche un(e) data steward. Vous maîtrisez gouvernance, qualité des données et RGPD. Télétravail possible 2 jours par semaine. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-14T09:00:00.000Z",
+  "dateActualisation": "2026-11-14T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - ANGERS",
+   "codePostal": "49000",
+   "latitude": 47.478,
+   "longitude": -0.563
+  },
+  "romeCode": "M1801",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 1"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Annuel de 40000.0 Euros à 48000.0 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0018"
+  }
+ },
+ {
+  "id": "FICT0019",
+  "intitule": "Chargé de projet supply chain H/F",
+  "description": "Entreprise fictive n° 2 recherche un(e) chargé de projet supply chain. Vous maîtrisez SQL, Python, Power BI et ETL. Télétravail possible 2 jours par semaine. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-04T09:00:00.000Z",
+  "dateActualisation": "2026-11-04T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - CHATEAU GONTIER",
+   "codePostal": "53200",
+   "latitude": 47.828,
+   "longitude": -0.703
+  },
+  "romeCode": "N1301",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 2"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "commentaire": "Selon profil"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0019"
+  }
+ },
+ {
+  "id": "FICT0020",
+  "intitule": "Data Analyst H/F",
+  "description": "Entreprise fictive n° 3 recherche un(e) data analyst. Vous maîtrisez Python, SQL, Power BI et statistiques. Poste en présentiel. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-23T09:00:00.000Z",
+  "dateActualisation": "2026-11-23T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - CHOLET",
+   "codePostal": "49300",
+   "latitude": 47.06,
+   "longitude": -0.879
+  },
+  "romeCode": "M1403",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 3"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Industrie agroalimentaire",
+  "salaire": {
+   "libelle": "Mensuel de 2400.0 Euros sur 13.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0020"
+  }
+ },
+ {
+  "id": "FICT0021",
+  "intitule": "Data Analyst H/F",
+  "description": "Entreprise fictive n° 4 recherche un(e) data analyst. Vous maîtrisez Python, SQL, Power BI et statistiques. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-22T09:00:00.000Z",
+  "dateActualisation": "2026-11-22T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - CHATEAU GONTIER",
+   "codePostal": "53200",
+   "latitude": 47.828,
+   "longitude": -0.703
+  },
+  "romeCode": "M1403",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 4"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Annuel de 32000.0 Euros à 38000.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0021"
+  }
+ },
+ {
+  "id": "FICT0022",
+  "intitule": "Développeur décisionnel H/F",
+  "description": "Entreprise fictive n° 5 recherche un(e) développeur décisionnel. Vous maîtrisez SQL, Talend, entrepôt de données et Qlik Sense. Poste en présentiel. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-04T09:00:00.000Z",
+  "dateActualisation": "2026-11-04T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "85 - LA ROCHE SUR YON",
+   "codePostal": "85000",
+   "latitude": 46.67,
+   "longitude": -1.426
+  },
+  "romeCode": "M1805",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 5"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Horaire de 13.5 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0022"
+  }
+ },
+ {
+  "id": "FICT0023",
+  "intitule": "Chargé de reporting H/F",
+  "description": "Entreprise fictive n° 6 recherche un(e) chargé de reporting. Vous maîtrisez Excel, VBA et Power BI. Poste en présentiel. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-21T09:00:00.000Z",
+  "dateActualisation": "2026-11-21T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "85 - LA ROCHE SUR YON",
+   "codePostal": "85000",
+   "latitude": 46.67,
+   "longitude": -1.426
+  },
+  "romeCode": "M1205",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 6"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "commentaire": "Selon profil"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0023"
+  }
+ },
+ {
+  "id": "FICT0024",
+  "intitule": "Technicien de maintenance H/F",
+  "description": "Entreprise fictive n° 7 recherche un(e) technicien de maintenance. Vous maîtrisez électricité et habilitations. Télétravail possible 2 jours par semaine. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-07T09:00:00.000Z",
+  "dateActualisation": "2026-11-07T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - CHATEAU GONTIER",
+   "codePostal": "53200",
+   "latitude": 47.828,
+   "longitude": -0.703
+  },
+  "romeCode": "I1304",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 7"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Annuel de 32000.0 Euros à 38000.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0024"
+  }
+ },
+ {
+  "id": "FICT0025",
+  "intitule": "Consultant BI / Power BI H/F",
+  "description": "Entreprise fictive n° 8 recherche un(e) consultant bi / power bi. Vous maîtrisez Power BI, DAX, SQL Server et modélisation de données. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-03T09:00:00.000Z",
+  "dateActualisation": "2026-11-03T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - LAVAL",
+   "codePostal": "53000",
+   "latitude": 48.073,
+   "longitude": -0.77
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 8"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Industrie agroalimentaire",
+  "salaire": {
+   "commentaire": "Selon profil"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0025"
+  }
+ },
+ {
+  "id": "FICT0026",
+  "intitule": "Analyste de données junior (H/F)",
+  "description": "Entreprise fictive n° 9 recherche un(e) analyste de données junior (h/f). Vous maîtrisez SQL, Excel et Power BI. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-07T09:00:00.000Z",
+  "dateActualisation": "2026-11-07T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - CHOLET",
+   "codePostal": "49300",
+   "latitude": 47.06,
+   "longitude": -0.879
+  },
+  "romeCode": "M1403",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 9"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Annuel de 32000.0 Euros à 38000.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0026"
+  }
+ },
+ {
+  "id": "FICT0027",
+  "intitule": "Data Analyst H/F",
+  "description": "Entreprise fictive n° 10 recherche un(e) data analyst. Vous maîtrisez Python, SQL, Power BI et statistiques. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-15T09:00:00.000Z",
+  "dateActualisation": "2026-11-15T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "72 - LE MANS",
+   "codePostal": "72000",
+   "latitude": 48.006,
+   "longitude": 0.199
+  },
+  "romeCode": "M1403",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 10"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Banque",
+  "salaire": {
+   "libelle": "Annuel de 28000 Euros"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0027"
+  }
+ },
+ {
+  "id": "FICT0028",
+  "intitule": "Développeur décisionnel H/F",
+  "description": "Entreprise fictive n° 11 recherche un(e) développeur décisionnel. Vous maîtrisez SQL, Talend, entrepôt de données et Qlik Sense. Poste en présentiel. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-24T09:00:00.000Z",
+  "dateActualisation": "2026-11-24T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - LAVAL",
+   "codePostal": "53000",
+   "latitude": 48.073,
+   "longitude": -0.77
+  },
+  "romeCode": "M1805",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 11"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Industrie agroalimentaire",
+  "salaire": {
+   "libelle": "Horaire de 13.5 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0028"
+  }
+ },
+ {
+  "id": "FICT0029",
+  "intitule": "Data Analyst H/F",
+  "description": "Entreprise fictive n° 12 recherche un(e) data analyst. Vous maîtrisez Python, SQL, Power BI et statistiques. Télétravail possible 2 jours par semaine. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-06T09:00:00.000Z",
+  "dateActualisation": "2026-11-06T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "85 - LA ROCHE SUR YON",
+   "codePostal": "85000",
+   "latitude": 46.67,
+   "longitude": -1.426
+  },
+  "romeCode": "M1403",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 12"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Industrie agroalimentaire",
+  "salaire": {
+   "libelle": "Annuel de 32000.0 Euros à 38000.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0029"
+  }
+ },
+ {
+  "id": "FICT0030",
+  "intitule": "Business Analyst H/F",
+  "description": "Entreprise fictive n° 13 recherche un(e) business analyst. Vous maîtrisez SQL, Jira, méthode agile et anglais. Poste en présentiel. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-04T09:00:00.000Z",
+  "dateActualisation": "2026-11-04T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "44 - ST NAZAIRE",
+   "codePostal": "44600",
+   "latitude": 47.273,
+   "longitude": -2.213
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 13"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Industrie agroalimentaire",
+  "salaire": {
+   "commentaire": "Selon profil"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0030"
+  }
+ },
+ {
+  "id": "FICT0031",
+  "intitule": "Chargé de reporting H/F",
+  "description": "Entreprise fictive n° 14 recherche un(e) chargé de reporting. Vous maîtrisez Excel, VBA et Power BI. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-23T09:00:00.000Z",
+  "dateActualisation": "2026-11-23T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - CHATEAU GONTIER",
+   "codePostal": "53200",
+   "latitude": 47.828,
+   "longitude": -0.703
+  },
+  "romeCode": "M1205",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 14"
+  },
+  "typeContrat": "MIS",
+  "typeContratLibelle": "Mission intérimaire - 6 Mois",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Annuel de 40000.0 Euros à 48000.0 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0031"
+  }
+ },
+ {
+  "id": "FICT0032",
+  "intitule": "Consultant BI / Power BI H/F",
+  "description": "Entreprise fictive n° 15 recherche un(e) consultant bi / power bi. Vous maîtrisez Power BI, DAX, SQL Server et modélisation de données. Télétravail possible 2 jours par semaine. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-30T09:00:00.000Z",
+  "dateActualisation": "2026-11-30T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - LAVAL",
+   "codePostal": "53000",
+   "latitude": 48.073,
+   "longitude": -0.77
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 15"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Industrie agroalimentaire",
+  "salaire": {
+   "libelle": "Annuel de 28000 Euros"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0032"
+  }
+ },
+ {
+  "id": "FICT0033",
+  "intitule": "Analyste de données junior (H/F)",
+  "description": "Entreprise fictive n° 16 recherche un(e) analyste de données junior (h/f). Vous maîtrisez SQL, Excel et Power BI. Télétravail possible 2 jours par semaine. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-12T09:00:00.000Z",
+  "dateActualisation": "2026-11-12T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - CHOLET",
+   "codePostal": "49300",
+   "latitude": 47.06,
+   "longitude": -0.879
+  },
+  "romeCode": "M1403",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 16"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "libelle": "Horaire de 13.5 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0033"
+  }
+ },
+ {
+  "id": "FICT0034",
+  "intitule": "Consultant BI / Power BI H/F",
+  "description": "Entreprise fictive n° 0 recherche un(e) consultant bi / power bi. Vous maîtrisez Power BI, DAX, SQL Server et modélisation de données. Poste en présentiel. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-20T09:00:00.000Z",
+  "dateActualisation": "2026-11-20T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "85 - LA ROCHE SUR YON",
+   "codePostal": "85000",
+   "latitude": 46.67,
+   "longitude": -1.426
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 0"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Industrie agroalimentaire",
+  "salaire": {
+   "libelle": "Annuel de 40000.0 Euros à 48000.0 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0034"
+  }
+ },
+ {
+  "id": "FICT0035",
+  "intitule": "Consultant BI / Power BI H/F",
+  "description": "Entreprise fictive n° 1 recherche un(e) consultant bi / power bi. Vous maîtrisez Power BI, DAX, SQL Server et modélisation de données. Télétravail possible 2 jours par semaine. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-18T09:00:00.000Z",
+  "dateActualisation": "2026-11-18T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - LAVAL",
+   "codePostal": "53000",
+   "latitude": 48.073,
+   "longitude": -0.77
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 1"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Banque",
+  "salaire": {
+   "libelle": "Annuel de 40000.0 Euros à 48000.0 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0035"
+  }
+ },
+ {
+  "id": "FICT0036",
+  "intitule": "Technicien de maintenance H/F",
+  "description": "Entreprise fictive n° 2 recherche un(e) technicien de maintenance. Vous maîtrisez électricité et habilitations. Poste en présentiel. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-09T09:00:00.000Z",
+  "dateActualisation": "2026-11-09T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - CHATEAU GONTIER",
+   "codePostal": "53200",
+   "latitude": 47.828,
+   "longitude": -0.703
+  },
+  "romeCode": "I1304",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 2"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Industrie agroalimentaire",
+  "salaire": {
+   "libelle": "Annuel de 40000.0 Euros à 48000.0 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0036"
+  }
+ },
+ {
+  "id": "FICT0037",
+  "intitule": "Analyste de données junior (H/F)",
+  "description": "Entreprise fictive n° 3 recherche un(e) analyste de données junior (h/f). Vous maîtrisez SQL, Excel et Power BI. Télétravail possible 2 jours par semaine. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-11T09:00:00.000Z",
+  "dateActualisation": "2026-11-11T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "72 - LE MANS",
+   "codePostal": "72000",
+   "latitude": 48.006,
+   "longitude": 0.199
+  },
+  "romeCode": "M1403",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 3"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Annuel de 32000.0 Euros à 38000.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0037"
+  }
+ },
+ {
+  "id": "FICT0038",
+  "intitule": "Data Steward H/F",
+  "description": "Entreprise fictive n° 4 recherche un(e) data steward. Vous maîtrisez gouvernance, qualité des données et RGPD. Poste en présentiel. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-29T09:00:00.000Z",
+  "dateActualisation": "2026-11-29T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "72 - LE MANS",
+   "codePostal": "72000",
+   "latitude": 48.006,
+   "longitude": 0.199
+  },
+  "romeCode": "M1801",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 4"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "commentaire": "Selon profil"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0038"
+  }
+ },
+ {
+  "id": "FICT0039",
+  "intitule": "Business Analyst H/F",
+  "description": "Entreprise fictive n° 5 recherche un(e) business analyst. Vous maîtrisez SQL, Jira, méthode agile et anglais. Télétravail possible 2 jours par semaine. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-12T09:00:00.000Z",
+  "dateActualisation": "2026-11-12T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - ANGERS",
+   "codePostal": "49000",
+   "latitude": 47.478,
+   "longitude": -0.563
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 5"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Banque",
+  "salaire": {
+   "libelle": "Mensuel de 2400.0 Euros sur 13.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0039"
+  }
+ },
+ {
+  "id": "FICT0040",
+  "intitule": "Chargé de projet supply chain H/F",
+  "description": "Entreprise fictive n° 6 recherche un(e) chargé de projet supply chain. Vous maîtrisez SQL, Python, Power BI et ETL. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-28T09:00:00.000Z",
+  "dateActualisation": "2026-11-28T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "44 - ST NAZAIRE",
+   "codePostal": "44600",
+   "latitude": 47.273,
+   "longitude": -2.213
+  },
+  "romeCode": "N1301",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 6"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Banque",
+  "salaire": {
+   "libelle": "Mensuel de 2400.0 Euros sur 13.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0040"
+  }
+ },
+ {
+  "id": "FICT0041",
+  "intitule": "Assistant commercial H/F",
+  "description": "Entreprise fictive n° 7 recherche un(e) assistant commercial. Vous maîtrisez Excel et CRM. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-24T09:00:00.000Z",
+  "dateActualisation": "2026-11-24T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - ANGERS",
+   "codePostal": "49000",
+   "latitude": 47.478,
+   "longitude": -0.563
+  },
+  "romeCode": "D1401",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 7"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "libelle": "Mensuel de 2400.0 Euros sur 13.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0041"
+  }
+ },
+ {
+  "id": "FICT0042",
+  "intitule": "Consultant BI / Power BI H/F",
+  "description": "Entreprise fictive n° 8 recherche un(e) consultant bi / power bi. Vous maîtrisez Power BI, DAX, SQL Server et modélisation de données. Télétravail possible 2 jours par semaine. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-16T09:00:00.000Z",
+  "dateActualisation": "2026-11-16T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "44 - ST NAZAIRE",
+   "codePostal": "44600",
+   "latitude": 47.273,
+   "longitude": -2.213
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 8"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "libelle": "Annuel de 28000 Euros"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0042"
+  }
+ },
+ {
+  "id": "FICT0043",
+  "intitule": "Data Engineer (F/H)",
+  "description": "Entreprise fictive n° 9 recherche un(e) data engineer (f/h). Vous maîtrisez Python, Spark, Airflow, AWS et dbt. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-13T09:00:00.000Z",
+  "dateActualisation": "2026-11-13T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - CHOLET",
+   "codePostal": "49300",
+   "latitude": 47.06,
+   "longitude": -0.879
+  },
+  "romeCode": "M1805",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 9"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "commentaire": "Selon profil"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0043"
+  }
+ },
+ {
+  "id": "FICT0044",
+  "intitule": "Data Scientist H/F",
+  "description": "Entreprise fictive n° 10 recherche un(e) data scientist. Vous maîtrisez Python, machine learning, scikit-learn et anglais. Télétravail possible 2 jours par semaine. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-11T09:00:00.000Z",
+  "dateActualisation": "2026-11-11T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "72 - LE MANS",
+   "codePostal": "72000",
+   "latitude": 48.006,
+   "longitude": 0.199
+  },
+  "romeCode": "M1403",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 10"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Banque",
+  "salaire": {
+   "libelle": "Annuel de 40000.0 Euros à 48000.0 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0044"
+  }
+ },
+ {
+  "id": "FICT0045",
+  "intitule": "Business Analyst H/F",
+  "description": "Entreprise fictive n° 11 recherche un(e) business analyst. Vous maîtrisez SQL, Jira, méthode agile et anglais. Poste en présentiel. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-12T09:00:00.000Z",
+  "dateActualisation": "2026-11-12T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - LAVAL",
+   "codePostal": "53000",
+   "latitude": 48.073,
+   "longitude": -0.77
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 11"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Industrie agroalimentaire",
+  "salaire": {
+   "libelle": "Mensuel de 2800.0 Euros à 3200.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0045"
+  }
+ },
+ {
+  "id": "FICT0046",
+  "intitule": "Chargé de reporting H/F",
+  "description": "Entreprise fictive n° 12 recherche un(e) chargé de reporting. Vous maîtrisez Excel, VBA et Power BI. Poste en présentiel. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-01T09:00:00.000Z",
+  "dateActualisation": "2026-11-01T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - CHOLET",
+   "codePostal": "49300",
+   "latitude": 47.06,
+   "longitude": -0.879
+  },
+  "romeCode": "M1205",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 12"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Horaire de 13.5 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0046"
+  }
+ },
+ {
+  "id": "FICT0047",
+  "intitule": "Analyste de données junior (H/F)",
+  "description": "Entreprise fictive n° 13 recherche un(e) analyste de données junior (h/f). Vous maîtrisez SQL, Excel et Power BI. Poste en présentiel. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-04T09:00:00.000Z",
+  "dateActualisation": "2026-11-04T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - CHATEAU GONTIER",
+   "codePostal": "53200",
+   "latitude": 47.828,
+   "longitude": -0.703
+  },
+  "romeCode": "M1403",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 13"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Annuel de 40000.0 Euros à 48000.0 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0047"
+  }
+ },
+ {
+  "id": "FICT0048",
+  "intitule": "Data Scientist H/F",
+  "description": "Entreprise fictive n° 14 recherche un(e) data scientist. Vous maîtrisez Python, machine learning, scikit-learn et anglais. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-07T09:00:00.000Z",
+  "dateActualisation": "2026-11-07T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "72 - LE MANS",
+   "codePostal": "72000",
+   "latitude": 48.006,
+   "longitude": 0.199
+  },
+  "romeCode": "M1403",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 14"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "libelle": "Annuel de 32000.0 Euros à 38000.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0048"
+  }
+ },
+ {
+  "id": "FICT0049",
+  "intitule": "Chargé de reporting H/F",
+  "description": "Entreprise fictive n° 15 recherche un(e) chargé de reporting. Vous maîtrisez Excel, VBA et Power BI. Poste en présentiel. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-26T09:00:00.000Z",
+  "dateActualisation": "2026-11-26T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "44 - NANTES",
+   "codePostal": "44000",
+   "latitude": 47.218,
+   "longitude": -1.553
+  },
+  "romeCode": "M1205",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 15"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Annuel de 28000 Euros"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0049"
+  }
+ },
+ {
+  "id": "FICT0050",
+  "intitule": "Contrôleur de gestion H/F",
+  "description": "Entreprise fictive n° 16 recherche un(e) contrôleur de gestion. Vous maîtrisez Excel, SAP et Power BI. Poste en présentiel. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-26T09:00:00.000Z",
+  "dateActualisation": "2026-11-26T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - CHOLET",
+   "codePostal": "49300",
+   "latitude": 47.06,
+   "longitude": -0.879
+  },
+  "romeCode": "M1204",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 16"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "commentaire": "Selon profil"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0050"
+  }
+ },
+ {
+  "id": "FICT0051",
+  "intitule": "Data Steward H/F",
+  "description": "Entreprise fictive n° 0 recherche un(e) data steward. Vous maîtrisez gouvernance, qualité des données et RGPD. Poste en présentiel. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-08T09:00:00.000Z",
+  "dateActualisation": "2026-11-08T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - CHATEAU GONTIER",
+   "codePostal": "53200",
+   "latitude": 47.828,
+   "longitude": -0.703
+  },
+  "romeCode": "M1801",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 0"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Banque",
+  "salaire": {
+   "libelle": "Mensuel de 2400.0 Euros sur 13.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0051"
+  }
+ },
+ {
+  "id": "FICT0052",
+  "intitule": "Consultant BI / Power BI H/F",
+  "description": "Entreprise fictive n° 1 recherche un(e) consultant bi / power bi. Vous maîtrisez Power BI, DAX, SQL Server et modélisation de données. Télétravail possible 2 jours par semaine. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-20T09:00:00.000Z",
+  "dateActualisation": "2026-11-20T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "44 - NANTES",
+   "codePostal": "44000",
+   "latitude": 47.218,
+   "longitude": -1.553
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 1"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Banque",
+  "salaire": {
+   "libelle": "Mensuel de 2800.0 Euros à 3200.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0052"
+  }
+ },
+ {
+  "id": "FICT0053",
+  "intitule": "Technicien de maintenance H/F",
+  "description": "Entreprise fictive n° 2 recherche un(e) technicien de maintenance. Vous maîtrisez électricité et habilitations. Poste en présentiel. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-21T09:00:00.000Z",
+  "dateActualisation": "2026-11-21T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "72 - LE MANS",
+   "codePostal": "72000",
+   "latitude": 48.006,
+   "longitude": 0.199
+  },
+  "romeCode": "I1304",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 2"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "commentaire": "Selon profil"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0053"
+  }
+ },
+ {
+  "id": "FICT0054",
+  "intitule": "Développeur décisionnel H/F",
+  "description": "Entreprise fictive n° 3 recherche un(e) développeur décisionnel. Vous maîtrisez SQL, Talend, entrepôt de données et Qlik Sense. Télétravail possible 2 jours par semaine. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-15T09:00:00.000Z",
+  "dateActualisation": "2026-11-15T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - ANGERS",
+   "codePostal": "49000",
+   "latitude": 47.478,
+   "longitude": -0.563
+  },
+  "romeCode": "M1805",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 3"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "commentaire": "Selon profil"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0054"
+  }
+ },
+ {
+  "id": "FICT0055",
+  "intitule": "Consultant BI / Power BI H/F",
+  "description": "Entreprise fictive n° 4 recherche un(e) consultant bi / power bi. Vous maîtrisez Power BI, DAX, SQL Server et modélisation de données. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-20T09:00:00.000Z",
+  "dateActualisation": "2026-11-20T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "85 - LA ROCHE SUR YON",
+   "codePostal": "85000",
+   "latitude": 46.67,
+   "longitude": -1.426
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 4"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Mensuel de 2800.0 Euros à 3200.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0055"
+  }
+ },
+ {
+  "id": "FICT0056",
+  "intitule": "Consultant BI / Power BI H/F",
+  "description": "Entreprise fictive n° 5 recherche un(e) consultant bi / power bi. Vous maîtrisez Power BI, DAX, SQL Server et modélisation de données. Poste en présentiel. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-27T09:00:00.000Z",
+  "dateActualisation": "2026-11-27T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "85 - LA ROCHE SUR YON",
+   "codePostal": "85000",
+   "latitude": 46.67,
+   "longitude": -1.426
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 5"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Banque",
+  "salaire": {
+   "libelle": "Annuel de 28000 Euros"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0056"
+  }
+ },
+ {
+  "id": "FICT0057",
+  "intitule": "Data Engineer (F/H)",
+  "description": "Entreprise fictive n° 6 recherche un(e) data engineer (f/h). Vous maîtrisez Python, Spark, Airflow, AWS et dbt. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-09T09:00:00.000Z",
+  "dateActualisation": "2026-11-09T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "85 - LA ROCHE SUR YON",
+   "codePostal": "85000",
+   "latitude": 46.67,
+   "longitude": -1.426
+  },
+  "romeCode": "M1805",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 6"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Banque",
+  "salaire": {
+   "commentaire": "Selon profil"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0057"
+  }
+ },
+ {
+  "id": "FICT0058",
+  "intitule": "Consultant BI / Power BI H/F",
+  "description": "Entreprise fictive n° 7 recherche un(e) consultant bi / power bi. Vous maîtrisez Power BI, DAX, SQL Server et modélisation de données. Télétravail possible 2 jours par semaine. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-07T09:00:00.000Z",
+  "dateActualisation": "2026-11-07T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - CHOLET",
+   "codePostal": "49300",
+   "latitude": 47.06,
+   "longitude": -0.879
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 7"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "libelle": "Mensuel de 2800.0 Euros à 3200.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0058"
+  }
+ },
+ {
+  "id": "FICT0059",
+  "intitule": "Data Steward H/F",
+  "description": "Entreprise fictive n° 8 recherche un(e) data steward. Vous maîtrisez gouvernance, qualité des données et RGPD. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-14T09:00:00.000Z",
+  "dateActualisation": "2026-11-14T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "85 - LA ROCHE SUR YON",
+   "codePostal": "85000",
+   "latitude": 46.67,
+   "longitude": -1.426
+  },
+  "romeCode": "M1801",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 8"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Mensuel de 2800.0 Euros à 3200.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0059"
+  }
+ },
+ {
+  "id": "FICT0060",
+  "intitule": "Data Analyst H/F",
+  "description": "Entreprise fictive n° 9 recherche un(e) data analyst. Vous maîtrisez Python, SQL, Power BI et statistiques. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-29T09:00:00.000Z",
+  "dateActualisation": "2026-11-29T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - CHATEAU GONTIER",
+   "codePostal": "53200",
+   "latitude": 47.828,
+   "longitude": -0.703
+  },
+  "romeCode": "M1403",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 9"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Banque",
+  "salaire": {
+   "libelle": "Annuel de 28000 Euros"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0060"
+  }
+ },
+ {
+  "id": "FICT0061",
+  "intitule": "Data Engineer (F/H)",
+  "description": "Entreprise fictive n° 10 recherche un(e) data engineer (f/h). Vous maîtrisez Python, Spark, Airflow, AWS et dbt. Poste en présentiel. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-22T09:00:00.000Z",
+  "dateActualisation": "2026-11-22T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "72 - LE MANS",
+   "codePostal": "72000",
+   "latitude": 48.006,
+   "longitude": 0.199
+  },
+  "romeCode": "M1805",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 10"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Annuel de 32000.0 Euros à 38000.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0061"
+  }
+ },
+ {
+  "id": "FICT0062",
+  "intitule": "Consultant BI / Power BI H/F",
+  "description": "Entreprise fictive n° 11 recherche un(e) consultant bi / power bi. Vous maîtrisez Power BI, DAX, SQL Server et modélisation de données. Télétravail possible 2 jours par semaine. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-22T09:00:00.000Z",
+  "dateActualisation": "2026-11-22T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "44 - NANTES",
+   "codePostal": "44000",
+   "latitude": 47.218,
+   "longitude": -1.553
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 11"
+  },
+  "typeContrat": "MIS",
+  "typeContratLibelle": "Mission intérimaire - 6 Mois",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Banque",
+  "salaire": {
+   "libelle": "Mensuel de 2800.0 Euros à 3200.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0062"
+  }
+ },
+ {
+  "id": "FICT0063",
+  "intitule": "Contrôleur de gestion H/F",
+  "description": "Entreprise fictive n° 12 recherche un(e) contrôleur de gestion. Vous maîtrisez Excel, SAP et Power BI. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-07T09:00:00.000Z",
+  "dateActualisation": "2026-11-07T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - ANGERS",
+   "codePostal": "49000",
+   "latitude": 47.478,
+   "longitude": -0.563
+  },
+  "romeCode": "M1204",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 12"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Horaire de 13.5 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0063"
+  }
+ },
+ {
+  "id": "FICT0064",
+  "intitule": "Data Engineer (F/H)",
+  "description": "Entreprise fictive n° 13 recherche un(e) data engineer (f/h). Vous maîtrisez Python, Spark, Airflow, AWS et dbt. Poste en présentiel. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-01T09:00:00.000Z",
+  "dateActualisation": "2026-11-01T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "72 - LE MANS",
+   "codePostal": "72000",
+   "latitude": 48.006,
+   "longitude": 0.199
+  },
+  "romeCode": "M1805",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 13"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Banque",
+  "salaire": {
+   "libelle": "Horaire de 13.5 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0064"
+  }
+ },
+ {
+  "id": "FICT0065",
+  "intitule": "Chargé de projet supply chain H/F",
+  "description": "Entreprise fictive n° 14 recherche un(e) chargé de projet supply chain. Vous maîtrisez SQL, Python, Power BI et ETL. Télétravail possible 2 jours par semaine. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-25T09:00:00.000Z",
+  "dateActualisation": "2026-11-25T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "44 - ST NAZAIRE",
+   "codePostal": "44600",
+   "latitude": 47.273,
+   "longitude": -2.213
+  },
+  "romeCode": "N1301",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 14"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Industrie agroalimentaire",
+  "salaire": {
+   "libelle": "Mensuel de 2400.0 Euros sur 13.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0065"
+  }
+ },
+ {
+  "id": "FICT0066",
+  "intitule": "Business Analyst H/F",
+  "description": "Entreprise fictive n° 15 recherche un(e) business analyst. Vous maîtrisez SQL, Jira, méthode agile et anglais. Poste en présentiel. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-04T09:00:00.000Z",
+  "dateActualisation": "2026-11-04T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - ANGERS",
+   "codePostal": "49000",
+   "latitude": 47.478,
+   "longitude": -0.563
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 15"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "libelle": "Annuel de 28000 Euros"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0066"
+  }
+ },
+ {
+  "id": "FICT0067",
+  "intitule": "Assistant commercial H/F",
+  "description": "Entreprise fictive n° 16 recherche un(e) assistant commercial. Vous maîtrisez Excel et CRM. Poste en présentiel. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-24T09:00:00.000Z",
+  "dateActualisation": "2026-11-24T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - CHATEAU GONTIER",
+   "codePostal": "53200",
+   "latitude": 47.828,
+   "longitude": -0.703
+  },
+  "romeCode": "D1401",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 16"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "libelle": "Annuel de 32000.0 Euros à 38000.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0067"
+  }
+ },
+ {
+  "id": "FICT0068",
+  "intitule": "Analyste de données junior (H/F)",
+  "description": "Entreprise fictive n° 0 recherche un(e) analyste de données junior (h/f). Vous maîtrisez SQL, Excel et Power BI. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-30T09:00:00.000Z",
+  "dateActualisation": "2026-11-30T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "44 - NANTES",
+   "codePostal": "44000",
+   "latitude": 47.218,
+   "longitude": -1.553
+  },
+  "romeCode": "M1403",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 0"
+  },
+  "typeContrat": "MIS",
+  "typeContratLibelle": "Mission intérimaire - 6 Mois",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Industrie agroalimentaire",
+  "salaire": {
+   "libelle": "Mensuel de 2400.0 Euros sur 13.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0068"
+  }
+ },
+ {
+  "id": "FICT0069",
+  "intitule": "Business Analyst H/F",
+  "description": "Entreprise fictive n° 1 recherche un(e) business analyst. Vous maîtrisez SQL, Jira, méthode agile et anglais. Poste en présentiel. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-28T09:00:00.000Z",
+  "dateActualisation": "2026-11-28T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - CHOLET",
+   "codePostal": "49300",
+   "latitude": 47.06,
+   "longitude": -0.879
+  },
+  "romeCode": "M1806",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 1"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "commentaire": "Selon profil"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0069"
+  }
+ },
+ {
+  "id": "FICT0070",
+  "intitule": "Data Steward H/F",
+  "description": "Entreprise fictive n° 2 recherche un(e) data steward. Vous maîtrisez gouvernance, qualité des données et RGPD. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-21T09:00:00.000Z",
+  "dateActualisation": "2026-11-21T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "72 - LE MANS",
+   "codePostal": "72000",
+   "latitude": 48.006,
+   "longitude": 0.199
+  },
+  "romeCode": "M1801",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 2"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Mensuel de 2800.0 Euros à 3200.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0070"
+  }
+ },
+ {
+  "id": "FICT0071",
+  "intitule": "Analyste de données junior (H/F)",
+  "description": "Entreprise fictive n° 3 recherche un(e) analyste de données junior (h/f). Vous maîtrisez SQL, Excel et Power BI. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-27T09:00:00.000Z",
+  "dateActualisation": "2026-11-27T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "72 - LE MANS",
+   "codePostal": "72000",
+   "latitude": 48.006,
+   "longitude": 0.199
+  },
+  "romeCode": "M1403",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 3"
+  },
+  "typeContrat": "MIS",
+  "typeContratLibelle": "Mission intérimaire - 6 Mois",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Banque",
+  "salaire": {
+   "libelle": "Mensuel de 2800.0 Euros à 3200.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0071"
+  }
+ },
+ {
+  "id": "FICT0072",
+  "intitule": "Technicien de maintenance H/F",
+  "description": "Entreprise fictive n° 4 recherche un(e) technicien de maintenance. Vous maîtrisez électricité et habilitations. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-25T09:00:00.000Z",
+  "dateActualisation": "2026-11-25T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - LAVAL",
+   "codePostal": "53000",
+   "latitude": 48.073,
+   "longitude": -0.77
+  },
+  "romeCode": "I1304",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 4"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "libelle": "Mensuel de 2800.0 Euros à 3200.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0072"
+  }
+ },
+ {
+  "id": "FICT0073",
+  "intitule": "Data Scientist H/F",
+  "description": "Entreprise fictive n° 5 recherche un(e) data scientist. Vous maîtrisez Python, machine learning, scikit-learn et anglais. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-29T09:00:00.000Z",
+  "dateActualisation": "2026-11-29T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - CHOLET",
+   "codePostal": "49300",
+   "latitude": 47.06,
+   "longitude": -0.879
+  },
+  "romeCode": "M1403",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 5"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "D",
+  "experienceLibelle": "Débutant accepté",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Annuel de 28000 Euros"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0073"
+  }
+ },
+ {
+  "id": "FICT0074",
+  "intitule": "Data Scientist H/F",
+  "description": "Entreprise fictive n° 6 recherche un(e) data scientist. Vous maîtrisez Python, machine learning, scikit-learn et anglais. Télétravail possible 2 jours par semaine. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-16T09:00:00.000Z",
+  "dateActualisation": "2026-11-16T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "44 - NANTES",
+   "codePostal": "44000",
+   "latitude": 47.218,
+   "longitude": -1.553
+  },
+  "romeCode": "M1403",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 6"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "libelle": "Annuel de 40000.0 Euros à 48000.0 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0074"
+  }
+ },
+ {
+  "id": "FICT0075",
+  "intitule": "Data Engineer (F/H)",
+  "description": "Entreprise fictive n° 7 recherche un(e) data engineer (f/h). Vous maîtrisez Python, Spark, Airflow, AWS et dbt. Télétravail possible 2 jours par semaine. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-07T09:00:00.000Z",
+  "dateActualisation": "2026-11-07T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - LAVAL",
+   "codePostal": "53000",
+   "latitude": 48.073,
+   "longitude": -0.77
+  },
+  "romeCode": "M1805",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 7"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Mensuel de 2800.0 Euros à 3200.0 Euros sur 12.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0075"
+  }
+ },
+ {
+  "id": "FICT0076",
+  "intitule": "Data Steward H/F",
+  "description": "Entreprise fictive n° 8 recherche un(e) data steward. Vous maîtrisez gouvernance, qualité des données et RGPD. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-16T09:00:00.000Z",
+  "dateActualisation": "2026-11-16T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "49 - CHOLET",
+   "codePostal": "49300",
+   "latitude": 47.06,
+   "longitude": -0.879
+  },
+  "romeCode": "M1801",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 8"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Conseil informatique",
+  "salaire": {
+   "commentaire": "Selon profil"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0076"
+  }
+ },
+ {
+  "id": "FICT0077",
+  "intitule": "Développeur décisionnel H/F",
+  "description": "Entreprise fictive n° 9 recherche un(e) développeur décisionnel. Vous maîtrisez SQL, Talend, entrepôt de données et Qlik Sense. Rigueur et autonomie. ",
+  "dateCreation": "2026-11-19T09:00:00.000Z",
+  "dateActualisation": "2026-11-19T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "72 - LE MANS",
+   "codePostal": "72000",
+   "latitude": 48.006,
+   "longitude": 0.199
+  },
+  "romeCode": "M1805",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 9"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Horaire de 13.5 Euros sur 12 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0077"
+  }
+ },
+ {
+  "id": "FICT0078",
+  "intitule": "Technicien de maintenance H/F",
+  "description": "Entreprise fictive n° 10 recherche un(e) technicien de maintenance. Vous maîtrisez électricité et habilitations. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-10T09:00:00.000Z",
+  "dateActualisation": "2026-11-10T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "53 - CHATEAU GONTIER",
+   "codePostal": "53200",
+   "latitude": 47.828,
+   "longitude": -0.703
+  },
+  "romeCode": "I1304",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 10"
+  },
+  "typeContrat": "CDI",
+  "typeContratLibelle": "Contrat à durée indéterminée",
+  "experienceExige": "S",
+  "experienceLibelle": "2 An(s) - expérience souhaitée",
+  "qualificationLibelle": "Employé qualifié",
+  "secteurActiviteLibelle": "Banque",
+  "salaire": {
+   "commentaire": "Selon profil"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0078"
+  }
+ },
+ {
+  "id": "FICT0079",
+  "intitule": "Data Scientist H/F",
+  "description": "Entreprise fictive n° 11 recherche un(e) data scientist. Vous maîtrisez Python, machine learning, scikit-learn et anglais. Télétravail possible 2 jours par semaine. Vous construisez des tableaux de bord pour les équipes métier. ",
+  "dateCreation": "2026-11-23T09:00:00.000Z",
+  "dateActualisation": "2026-11-23T09:00:00.000Z",
+  "lieuTravail": {
+   "libelle": "44 - ST NAZAIRE",
+   "codePostal": "44600",
+   "latitude": 47.273,
+   "longitude": -2.213
+  },
+  "romeCode": "M1403",
+  "romeLibelle": "Libellé ROME fictif",
+  "entreprise": {
+   "nom": "ENTREPRISE FICTIVE 11"
+  },
+  "typeContrat": "CDD",
+  "typeContratLibelle": "Contrat à durée déterminée - 12 Mois",
+  "experienceExige": "E",
+  "experienceLibelle": "3 An(s) - expérience exigée",
+  "qualificationLibelle": "Cadre",
+  "secteurActiviteLibelle": "Commerce de gros",
+  "salaire": {
+   "libelle": "Mensuel de 2400.0 Euros sur 13.0 mois"
+  },
+  "alternance": false,
+  "origineOffre": {
+   "origine": "1",
+   "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/FICT0079"
+  }
+ }
+]
