@@ -4,3 +4,5 @@ __pycache__/
 *.pyc
 mon_env/
 .pytest_cache/
+# identifiants téléchargés depuis francetravail.io
+identifiants*.json
