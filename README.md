@@ -6,8 +6,12 @@ couvre-t-il déjà ?
 
 Projet personnel de **Patrick MWANIA MAZEMBE**, data analyst formé à la Wild Code School (IA et Big Data).
 
-> **État du projet :** chaîne de traitement écrite et testée sur des offres fictives. Les résultats réels
-> seront ajoutés ici après plusieurs semaines de collecte quotidienne.
+> **État du projet (décembre 2026) :** l'accès à l'API Offres d'emploi de France Travail est suspendu pour
+> les nouveaux utilisateurs. Le projet s'appuie donc sur les statistiques officielles de l'API
+> **Marché du travail** (offres, demandeurs d'emploi, tension par métier et territoire) et sur le référentiel
+> **ROME 4.0** (compétences par métier) : [`src/collecte_marche.py`](src/collecte_marche.py). La chaîne
+> d'analyse des annonces (`collecte.py`, `transformation.py`, `analyse.py`) est conservée, testée sur des
+> offres fictives, pour le jour où cet accès sera rouvert.
 
 ## Questions
 
