@@ -6,7 +6,8 @@ Sources (francetravail.io) :
 
 Les réponses brutes sont stockées dans SQLite (table `reponses`), puis aplaties en tables d'analyse.
 
-    python src/collecte_marche.py
+    python src/collecte_marche.py          # ne refait que les appels manquants
+    python src/collecte_marche.py --tout   # recollecte tout (nouvelle publication trimestrielle)
 """
 import json
 import sqlite3
@@ -54,21 +55,36 @@ def enregistrer(con, source, indicateur, tt, t, activite, contenu):
     con.commit()
 
 
-def code_national(client):
-    """Le code du territoire national n'est pas documenté : on le lit dans le référentiel."""
-    try:
-        t = client.get("/v1/referentiel/territoires/NAT")["territoires"]
-        return t[0]["codeTerritoire"]
-    except (ErreurAPI, KeyError, IndexError, TypeError):
-        return "FR"
+def code_referentiel(client, chemin, cle, code, libelle, preferes):
+    """Lit un code dans un référentiel de l'API (territoire national, activité « tous métiers »).
+
+    Le référentiel peut contenir plusieurs entrées (ex. niveau national : France entière, métropole, DOM) :
+    on choisit la première dont le libellé contient un des mots préférés, dans l'ordre.
+    """
+    entrees = client.get(chemin)[cle]
+    print("Référentiel", chemin, ":", [(e[code], e[libelle]) for e in entrees])
+    for mot in preferes:
+        for e in entrees:
+            if mot in e[libelle].upper():
+                return e[code]
+    return entrees[0][code]
 
 
 def collecter(con):
     load_dotenv(config.RACINE / ".env")
     marche = ClientFT("marche", pause=0.2)
-    nat = code_national(marche)
+    nat = code_referentiel(marche, "/v1/referentiel/territoires/NAT", "territoires", "codeTerritoire",
+                           "libelleTerritoire", ["ENTI", "FRANCE", "METROPOL", "MÉTROPOL"])
+    cumul = code_referentiel(marche, "/v1/referentiel/activites/CUMUL", "activites", "codeActivite",
+                             "libelleActivite", ["TOUTES", "TOUS", "CUMUL"])
     territoires = [(tt, nat if tt == "NAT" else t) for tt, t in TERRITOIRES]
-    activites = [("ROME", code) for code in METIERS_DATA] + [("CUMUL", "0")]   # CUMUL = tous métiers
+    activites = [("ROME", code) for code in METIERS_DATA] + [("CUMUL", cumul)]   # CUMUL = tous métiers
+    # on retire les réponses d'un ancien périmètre (ex. mauvais code national)
+    garder = {t for _, t in territoires}
+    con.execute(f"DELETE FROM reponses WHERE source = 'marche' AND territoire NOT IN ({','.join('?' * len(garder))})",
+                tuple(garder))
+    deja = set(con.execute("SELECT indicateur, type_territoire, territoire, activite FROM reponses").fetchall())
+    tout = "--tout" in sys.argv
 
     requetes = []
     for tt, t in territoires:
@@ -84,6 +100,8 @@ def collecter(con):
 
     erreurs = 0
     for i, (ind, chemin, tt, t, a, corps) in enumerate(requetes, 1):
+        if not tout and (ind, tt, t, a) in deja:      # déjà collecté : on ne refait pas l'appel
+            continue
         try:
             rep = marche.post(chemin, corps)
             enregistrer(con, "marche", ind, tt, t, a, rep or {})
@@ -95,6 +113,8 @@ def collecter(con):
 
     metiers = ClientFT("metiers", pause=1.1)       # limite : 1 appel par seconde
     for code in METIERS_DATA:
+        if not tout and ("METIER", "", "", code) in deja:
+            continue
         try:
             enregistrer(con, "rome", "METIER", "", "", code, metiers.get(f"/v1/metiers/metier/{code}"))
             print(f"ROME {code} ok")
