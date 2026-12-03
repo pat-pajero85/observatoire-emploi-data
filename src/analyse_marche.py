@@ -232,6 +232,53 @@ def graphiques(series, metiers, deps, dossier, p_off, p_de):
     fig.tight_layout(); fig.savefig(dossier / "offres_departements.png", dpi=150); plt.close(fig)
 
 
+def exports_powerbi(pb, series, metiers, deps, tens, savoirs, couverture, profil, res):
+    """Tables prêtes pour Power BI : séparateur « ; », décimales « , » (paramètres régionaux français)."""
+    opts = dict(index=False, sep=";", decimal=",", encoding="utf-8-sig")
+
+    # évolution : libellé du territoire et indices base 100 au premier trimestre
+    s = series.copy()
+    s["territoire_libelle"] = s["territoire"].map({REGION: "Pays de la Loire", FRANCE: "France métropolitaine"})
+    for col, nom in (("offres_data", "indice_offres_data"), ("offres_tous_metiers", "indice_tous_metiers")):
+        s[nom] = (s[col] / s.groupby("territoire")[col].transform("first") * 100).round(1)
+    s["part_data_pour_mille"] = s["part_data_pour_mille"].round(2)
+    s.to_csv(pb / "evolution_offres.csv", **opts)
+
+    # métiers : offres, demandeurs, tension et adéquation avec le profil dans une seule table
+    m = metiers.merge(tens[["code_rome", "tension_pdl", "tension_france"]], on="code_rome", how="left")
+    m["couverture_profil_pct"] = m["metier"].map(lambda x: couverture.get(x, {}).get("couverture_pct"))
+    m["competences_a_acquerir"] = m["metier"].map(lambda x: " · ".join(couverture.get(x, {}).get("a_acquerir", [])))
+    m.to_csv(pb / "metiers.csv", **opts)
+
+    deps.to_csv(pb / "departements.csv", **opts)
+
+    sv = savoirs.copy()
+    sv["couvert"] = sv["dans_mon_profil"].notna().map({True: "Oui", False: "Non"})
+    sv[["activite", "metier", "libelle", "couvert", "dans_mon_profil"]].to_csv(pb / "savoirs_rome.csv", **opts)
+
+    # indicateurs clés pour les cartes du tableau de bord
+    analyste = metiers.set_index("code_rome").loc["M1419"]
+    ev = res["evolution_pct"]
+    lignes = [
+        ("offres_data_pdl", f"Offres data en Pays de la Loire (12 mois à {res['periode_offres']})", res["offres_data_12m_pdl"]),
+        ("part_pdl", "Offres data pour 1 000 offres – Pays de la Loire", res["part_offres_data_pour_mille_pdl"]),
+        ("part_france", "Offres data pour 1 000 offres – France métropolitaine", res["part_offres_data_pour_mille_france"]),
+        ("evol_data_pdl", f"Évolution des offres data depuis {ev['data_pdl']['depuis']} – Pays de la Loire (%)", ev["data_pdl"]["depuis_pct"]),
+        ("evol_data_france", f"Évolution des offres data depuis {ev['data_france']['depuis']} – France (%)", ev["data_france"]["depuis_pct"]),
+        ("evol_tous_pdl", f"Évolution de toutes les offres depuis {ev['tous_metiers_pdl']['depuis']} – Pays de la Loire (%)", ev["tous_metiers_pdl"]["depuis_pct"]),
+        ("concurrence_analyst", "Demandeurs d'emploi par offre de Data analyst – Pays de la Loire", analyste["demandeurs_par_offre_pdl"]),
+        ("part_cdi", "Part de CDI dans les offres data (%)", profil["contrat"].get("CDI")),
+        ("part_bac5", "Part des offres data demandant Bac+5 (%)", profil["formation"].get(">= Bac + 5")),
+        ("part_44", "Part des offres data en Loire-Atlantique (%)", deps.set_index("code_dep").loc["44", "part_des_offres_data_regionales_pct"]),
+    ]
+    pd.DataFrame(lignes, columns=["cle", "libelle", "valeur"]).to_csv(pb / "indicateurs.csv", **opts)
+
+    # tension.csv est désormais incluse dans metiers.csv
+    ancien = pb / "tension.csv"
+    if ancien.exists():
+        ancien.unlink()
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--base", default=str(BASE))
@@ -276,13 +323,7 @@ def main():
     graphiques(series, metiers, deps, sortie, p_off, p_de)
     graphique_cibles(metiers, couverture, sortie, p_off)
 
-    pb = sortie / "powerbi"
-    opts = dict(index=False, sep=";", decimal=",", encoding="utf-8-sig")
-    series.to_csv(pb / "evolution_offres.csv", **opts)
-    metiers.to_csv(pb / "metiers.csv", **opts)
-    deps.to_csv(pb / "departements.csv", **opts)
-    tens.to_csv(pb / "tension.csv", **opts)
-    savoirs.to_csv(pb / "savoirs_rome.csv", **opts)
+    exports_powerbi(sortie / "powerbi", series, metiers, deps, tens, savoirs, couverture, profil, resultats)
     print(json.dumps(resultats, ensure_ascii=False, indent=2, default=float))
 
 

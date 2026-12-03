@@ -1,10 +1,10 @@
-﻿code_rome;metier;offres_12m_pdl;demandeurs_pdl;demandeurs_par_offre_pdl;offres_12m_france;demandeurs_france;demandeurs_par_offre_france
-M1811;Data engineer;550;80;0,15;9060;2080;0,23
-M1403;Chargé d'études socio-économiques;350;40;0,11;3670;990;0,27
-M1419;Data analyst;210;160;0,76;3350;4760;1,42
-M1851;Analyste décisionnel - BI;200;10;0,05;2580;350;0,14
-M1405;Data scientist;150;90;0,6;2940;2870;0,98
-M1872;Consultant décisionnel - BI;50;10;0,2;480;510;1,06
-M1414;Ingénieur statisticien;40;20;0,5;550;380;0,69
-M1824;Développeur décisionnel - BI;30;10;0,33;390;160;0,41
-M1423;Chief Data Officer;10;0;0,0;200;100;0,5
+﻿code_rome;metier;offres_12m_pdl;demandeurs_pdl;demandeurs_par_offre_pdl;offres_12m_france;demandeurs_france;demandeurs_par_offre_france;tension_pdl;tension_france;couverture_profil_pct;competences_a_acquerir
+M1811;Data engineer;550;80;0,15;9060;2080;0,23;5;4;33;Cryptologie · Data engineer · Déploiement de services cloud (cloud computing) · Gestion des risques (Risk Management) · Java · Maîtrise d'un outil de gestion de flux (Kafka, Flink…) · Modèle informatique client-serveur · Modélisation informatique · Programmation logicielle · Système d'exploitation Linux
+M1403;Chargé d'études socio-économiques;350;40;0,11;3670;990;0,27;4;2;43;Conception et analyse d'enquête · Economie · Maîtrise des modèles mathématiques, modélisation · Modélisation économique · Méthodes de prospective · Normes rédactionnelles · Socio-économie · Stratégies de communication digitale
+M1419;Data analyst;210;160;0,76;3350;4760;1,42;4;2;87;Planification média · Principes de rédaction du plan média
+M1851;Analyste décisionnel - BI;200;10;0,05;2580;350;0,14;5;4;64;Conformité réglementaire · Gestion de la performance d'entreprise · Planification stratégique · Principes d'optimisation des coûts
+M1405;Data scientist;150;90;0,6;2940;2870;0,98;4;2;50;Data engineer · Economie du développement durable · Gestion budgétaire · Gestion de la relation client (CRM) · Java · Langage C++ · Modélisation et simulation · Modélisation économique · Méthodes de prospective · Système d'exploitation Unix · Système d'exploitation Windows
+M1872;Consultant décisionnel - BI;50;10;0,2;480;510;1,06;5;4;47;Documentation technique pour les systèmes BI · Evaluation des besoins des utilisateurs · Leadership en gestion de projet · Modélisation informatique · Méthodes d'analyse (systémique, fonctionnelle, de risques, ...) · Méthodologie SAFe · Optimisation de la performance des systèmes BI · Progiciels de gestion intégrée d'entreprise (ERP) · Support technique aux utilisateurs de BI · Veille technologique en BI
+M1414;Ingénieur statisticien;40;20;0,5;550;380;0,69;4;2;64;Algorithmique · Analyse de l'audience cible · Méthodes de quantification · Planification d'expériences
+M1824;Développeur décisionnel - BI;30;10;0,33;390;160;0,41;5;4;45;Analyse des besoins des utilisateurs pour les solutions BI · Documentation technique des équipements · HTML · Java · Maintenance et mise à jour des solutions BI existantes · Modélisation informatique · Optimisation de la performance des systèmes BI · Programmation logicielle · Règlement Général européen sur la Protection des Données (RGPD) · Systèmes automatisés · Systèmes d'exploitation informatique
+M1423;Chief Data Officer;10;0;0,0;200;100;0,5;4;2;67;Bonnes connaissances des techniques de gestion des données et programmation informatique · Connaissance des réglementations sur la protection des données · Esprit d'initiative · Optimisation de stockage de données · Protection des données numériques · Sécurité des données

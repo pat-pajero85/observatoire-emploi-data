@@ -58,7 +58,8 @@ Choix à noter :
 - **Comparaison profil / ROME** : les diplômes cités par le ROME sont écartés ; chaque savoir est rapproché
   d'une compétence du profil par expressions régulières (`PROFIL_ROME`).
 
-**Outils :** Python (requests, pandas, matplotlib), SQLite, API REST avec OAuth2, Power BI.
+**Outils :** Python (requests, pandas, matplotlib), SQLite, API REST avec OAuth2, Power BI
+([guide du tableau de bord](docs/02_guide_power_bi.md)).
 
 ## Lancer le projet
 
