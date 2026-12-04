@@ -40,6 +40,16 @@ offre presque autant de postes, très peu de candidats et une bonne adéquation 
 plus prometteuse. Data engineer recrute le plus, mais demande des compétences encore à acquérir (cloud,
 Linux, Kafka, Java).
 
+## Tableau de bord Power BI
+
+Deux pages : le marché data en Pays de la Loire (chiffres clés, évolution, départements) et « Où postuler ? »
+(volume d'offres × adéquation avec mon profil ; un clic sur un métier affiche ses savoirs ROME, couverts ou non).
+
+![Tableau de bord, page « Où postuler ? »](reports/marche/dashboard_page2.png)
+
+Fichier : [reports/marche/DASHBOARD_MARCHE.pbix](reports/marche/DASHBOARD_MARCHE.pbix)
+([guide de construction](docs/02_guide_power_bi.md)).
+
 ## Démarche
 
 | Étape | Script | Ce qu'il fait |
