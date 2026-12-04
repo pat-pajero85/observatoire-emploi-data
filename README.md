@@ -45,7 +45,9 @@ Linux, Kafka, Java).
 Deux pages : le marché data en Pays de la Loire (chiffres clés, évolution, départements) et « Où postuler ? »
 (volume d'offres × adéquation avec mon profil ; un clic sur un métier affiche ses savoirs ROME, couverts ou non).
 
-![Tableau de bord, page « Où postuler ? »](reports/marche/dashboard_page2.png)
+| Le marché data en Pays de la Loire | Où postuler ? |
+|---|---|
+| ![Tableau de bord, page 1](reports/marche/dashboard_page1.png) | ![Tableau de bord, page 2](reports/marche/dashboard_page2.png) |
 
 Fichier : [reports/marche/DASHBOARD_MARCHE.pbix](reports/marche/DASHBOARD_MARCHE.pbix)
 ([guide de construction](docs/02_guide_power_bi.md)).
